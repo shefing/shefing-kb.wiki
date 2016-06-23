@@ -1,0 +1,7 @@
+Welcome to the shefing-kb wiki!
+
+We take knowledge very seriously and we want to summarize here all we've learn in term of technology, tools, technics, methodology that should be know by others. This has to be generic enough to be valuable outside the context of a specific project but articles can definitely refers to specific projects.
+
+== Open source tools ==
+
+=== Jekyll for static sites ====
