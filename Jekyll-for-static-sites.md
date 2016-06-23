@@ -7,3 +7,18 @@ Moreover, we have an opportunity that requires from us to create on the fly a st
 ## Most common way to create static sites today
 
 Today most of static sites that must be edited by people not familiar with HTML/CSS will be likely using [Wordpress](http://wordpress.org), or [Drupal](https://www.drupal.org/). Other popular CMS (Content Management System) such as Juimla, and many others (see http://cms-software-review.toptenreviews.com/). 
+
+The drawbacks of these systems is that because they are full scale (PHP for the most) applications running on top of a database (mySQL most often) so they are slower, they are more complex to maintain and enhance and they are more expensive to run within the cloud. 
+
+## What is Jekyll 
+
+*[Jekyll] (https://jekyllrb.com/) is a kind of compiler, that translates simple text written in [markdown](https://en.wikipedia.org/wiki/Markdown) or other simplified markup languages and will compile it to html/css. So you can enable users to edit or create content easily. For design intensive pages (home pages), we can even have straight html.
+* Jekyll makes use of [YAML](http://yaml.org) in what they call [front matter](https://jekyllrb.com/docs/frontmatter/), that is basically a YAML headers that when present is interpreted by Jekyll
+
+* Jekyll has also some type of templates that enable writers to have some level of dynamic capacities: 
+  `{{ site.time | date_to_string }}`
+
+
+
+
+
