@@ -4,4 +4,4 @@ We take knowledge very seriously and we want to summarize here all we've learn i
 
 # Open source tools
 
-## [[Jekyll for static sites]]
+### [[Jekyll for static sites]]
