@@ -1,1 +1,1 @@
-Knowledge is your hope
+_Knowledge is hope_
