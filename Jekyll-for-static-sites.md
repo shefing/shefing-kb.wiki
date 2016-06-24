@@ -27,10 +27,14 @@ will mean that the variable 'layout' is assigned the value 'post'.
 
 ## Jekyll resources
 
-*[Jekyll documentation](https://jekyllrb.com/docs/home/)
-*[Jekyll forum (aka talks)](https://talk.jekyllrb.com/)
-*[Jekyll cheat sheet](http://cheat.jekyll.tips/)
+* [Jekyll documentation](https://jekyllrb.com/docs/home/)
+* [Jekyll forum (aka talks)](https://talk.jekyllrb.com/)
+* [Jekyll cheat sheet](http://cheat.jekyll.tips/)
 
-## Jekyll free hosting on github
+## Jekyll hosting
 
-See https://help.github.com/articles/using-jekyll-as-a-static-site-generator-with-github-pages/
+* It has free hosting on github. See [Github documentation page](https://help.github.com/articles/using-jekyll-as-a-static-site-generator-with-github-pages/) for details.
+* It is possible to serve it simply from AWS S3 as documented [here](http://danielwhyte.com/app/design/2014/10/05/creating-a-jekyll-s3-server.html)
+* See the [Deployment methods](https://jekyllrb.com/docs/deployment-methods/)  in Jekyll documentation for more deployement options
+
+## CloudCannon: Jekyll hosting service
