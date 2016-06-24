@@ -47,6 +47,12 @@ Make it trivial for business users to have a local directory synchronized with d
 ### Editing online
 Nice client side editing, see [Visual Editor documentation] (https://docs.cloudcannon.com/editing/visual-editor/).
 
-### Testing environment
+### Testing domains
 
-### 
+See [Documentation page] (https://docs.cloudcannon.com/domains/testing-domains/)
+
+### Agency driven features
+It allows to have all sites served from 
+<client>.shefing.com, so all clients feel that they are in shefing hosting
+
+And many other features...
