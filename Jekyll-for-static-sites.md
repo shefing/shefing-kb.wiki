@@ -45,8 +45,8 @@ CloudCannon adds several important values to the basic Jekyll offering:
 Make it trivial for business users to have a local directory synchronized with dropbox to update their site
 
 ### Editing online
-Nice client side editing
+Nice client side editing, see [Visual Editor documentation] (https://docs.cloudcannon.com/editing/visual-editor/).
 
-### Testing environement
+### Testing environment
 
 ### 
