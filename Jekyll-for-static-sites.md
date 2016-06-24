@@ -13,13 +13,14 @@ The drawbacks of these systems is that because they are full scale (PHP for the 
 ## What is Jekyll 
 
 *[Jekyll] (https://jekyllrb.com/) is a kind of compiler, that translates simple text written in [markdown](https://en.wikipedia.org/wiki/Markdown) or other simplified markup languages and will compile it to html/css. So you can enable users to edit or create content easily. For design intensive pages (home pages), we can even have straight html.
-* Jekyll makes use of [YAML](http://yaml.org) in what they call [front matter](https://jekyllrb.com/docs/frontmatter/), that is basically a YAML headers that when present is interpreted by Jekyll
+*Jekyll makes use of [YAML](http://yaml.org) in what they call [front matter](https://jekyllrb.com/docs/frontmatter/), that is basically a YAML headers that when present is interpreted by Jekyll
 
-     \---
-       layout: post
-       title: Blogging Like a Hacker
-     \---
+    ---
+    layout: post
+    title: Blogging Like a Hacker
+    ---
 
+will mean that the variable 'layout' is assigned the value 'post'.
 
 * Jekyll has also some type of templates that enable writers to have some level of dynamic capacities: 
   `{{ site.time | date_to_string }}`
