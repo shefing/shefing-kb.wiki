@@ -22,10 +22,15 @@ The drawbacks of these systems is that because they are full scale (PHP for the 
 
 will mean that the variable 'layout' is assigned the value 'post'.
 
-* Jekyll has also some type of templates that enable writers to have some level of dynamic capacities: 
-  `{{ site.time | date_to_string }}`
+*Jekyll has also some type of templates that enable writers to have some level of dynamic capacities, that is purely client side: 
+  `{{ site.time | date_to_string }}` 
 
+## Jekyll resources
 
+*[Jekyll documentation](https://jekyllrb.com/docs/home/)
+*[Jekyll forum (aka talks)](https://talk.jekyllrb.com/)
+*[Jekyll cheat sheet](http://cheat.jekyll.tips/)
 
+## Jekyll free hosting on github
 
-
+See https://help.github.com/articles/using-jekyll-as-a-static-site-generator-with-github-pages/
