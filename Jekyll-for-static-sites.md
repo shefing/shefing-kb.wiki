@@ -10,7 +10,7 @@ Today most of static sites that must be edited by people not familiar with HTML/
 
 The drawbacks of these systems is that because they are full scale (PHP for the most) applications running on top of a database (mySQL most often) so they are slower, they are more complex to maintain and enhance and they are more expensive to run within the cloud. 
 
-## What is Jekyll 
+## About Jekyll 
 
 *[Jekyll] (https://jekyllrb.com/) is a kind of compiler, that translates simple text written in [markdown](https://en.wikipedia.org/wiki/Markdown) or other simplified markup languages and will compile it to html/css. So you can enable users to edit or create content easily. For design intensive pages (home pages), we can even have straight html.
 *Jekyll makes use of [YAML](http://yaml.org) in what they call [front matter](https://jekyllrb.com/docs/frontmatter/), that is basically a YAML headers that when present is interpreted by Jekyll
@@ -38,3 +38,15 @@ will mean that the variable 'layout' is assigned the value 'post'.
 * See the [Deployment methods](https://jekyllrb.com/docs/deployment-methods/)  in Jekyll documentation for more deployement options
 
 ## CloudCannon: Jekyll hosting service
+
+CloudCannon adds several important values to the basic Jekyll offering:
+
+### Synchronization with Dropbox and others
+Make it trivial for business users to have a local directory synchronized with dropbox to update their site
+
+### Editing online
+Nice client side editing
+
+### Testing environement
+
+### 
