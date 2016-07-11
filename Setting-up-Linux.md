@@ -33,7 +33,8 @@ I've selected [MINT](https://www.linuxmint.com/) since it appear to be a great d
 ### Ruby on rails
 Ruby people claim that we shall not use Linux package to install Ruby since it will end up into an old package but rather use [Ruby Version Manager - RVM](rvm.io).
 
-So it get there and run 
+So it get there and run:
+
     gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
     \curl -sSL https://get.rvm.io | bash -s stable
     \curl -sSL https://get.rvm.io | bash -s stable --rails
