@@ -17,14 +17,20 @@ I've selected [MINT](https://www.linuxmint.com/) since it appear to be a great d
     sudo apt-get install zsh # To install ZSH
     chsh -s /bin/zsh # To change default zsh
     wget --no-check-certificate http://install.ohmyz.sh -O - | sh # to install Oh my Zshell
-    sudo apt-get install git-core git # to install git 
-    sudo apt-get install heroku # to install [Heroku toolbelt](https://toolbelt.heroku.com/)
-    heroku # Initialize Heroku, enter credentials
     # Download Chrome from firefox browser and make it default
     sudo apt-get install guake # seems to be a better terminal than the default one
 
-## Ruby on rails
+## Git, Ruby on rails and Heroku
 
+### Git
+    sudo apt-get install git-core git # to install git 
+
+### Heroku toolbelt
+
+    sudo apt-get install heroku # to install [Heroku toolbelt](https://toolbelt.heroku.com/)
+    heroku # Initialize Heroku, enter credentials
+
+### Ruby on rails
 Ruby people claim that we shall not use Linux package to install Ruby since it will end up into an old package but rather use [Ruby Version Manager - RVM](rvm.io).
 
 So it get there and run 
