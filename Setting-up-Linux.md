@@ -1,0 +1,22 @@
+Linux is a great OS for developer, as MacOS and any UNIX flavor. Just avoid developing on Windows, at least when we have choice, since it's more complicated, less creative, less open etc.. Use Windows to develop with .NET and alike...
+
+## Linux OS setup
+
+### Distro selection
+I've selected [MINT](https://www.linuxmint.com/) since it appear to be a great distro these days, based on Ubuntu I've used for years and that is known to have elegant UI that is close to Windows. Also the most recent Cinammon flavor of MINT. Additionnally they code named their most recent version [Sarah](http://blog.linuxmint.com/?p=3051).
+
+### Installation
+
+* Download the ISO from the [Israeli mirror](http://mirror.isoc.org.il/pub/mint//stable/18/linuxmint-18-cinnamon-64bit.iso)
+* Setup a bootable USB drive. This was the most tricky part. I've used [Universal USB Installer](http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/) and I had to first reformat my drive to NTFS, the extended FAT was failing the bootable enablement.
+* Once having MINT CD ready as bootable on my drive I just restarted the PC and run the MINT installer, before going to lunch...
+
+## Initial setups
+
+    sudo apt-get update #to update the OS to the current.
+    sudo apt-get install zsh # To install ZSH
+    chsh -s /bin/zsh # To change default zsh
+    wget --no-check-certificate http://install.ohmyz.sh -O - | sh # to install Oh my Zshell
+    sudo apt-get install git-core git # to install git 
+    sudo apt-get heroku # to install [Heroku toolbelt](https://toolbelt.heroku.com/)
+    
