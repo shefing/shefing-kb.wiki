@@ -19,4 +19,7 @@ I've selected [MINT](https://www.linuxmint.com/) since it appear to be a great d
     wget --no-check-certificate http://install.ohmyz.sh -O - | sh # to install Oh my Zshell
     sudo apt-get install git-core git # to install git 
     sudo apt-get heroku # to install [Heroku toolbelt](https://toolbelt.heroku.com/)
-    
+    heroku # Initialize Heroku, enter credentials
+    # Download Chrome from firefox browser and make it default
+
+
