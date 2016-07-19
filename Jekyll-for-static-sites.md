@@ -56,3 +56,7 @@ It allows to have all sites served from
 <client>.shefing.com, so all clients feel that they are in shefing hosting
 
 And many other features: 404 pages, contact forms, 
+
+## Other hosting solutions
+
+* AWS S3 hosting, see [From Wordpress to Jekyll: My new blog setup](https://www.nczonline.net/blog/2015/08/wordpress-jekyll-my-new-blog-setup/)
