@@ -21,7 +21,8 @@ When you finish with all the partitions click "Apply".
 * Download the ISO from the [Ubunto](http://www.ubuntu.com/download/desktop)
 * Setup a bootable USB drive. This was the most tricky part. I've used [Universal USB Installer](http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/) and I had to first reformat my drive to NTFS, the extended FAT was failing the bootable enablement.
 * Once having Ubuntu CD ready as bootable on my drive I just restarted the PC,
-when the screen is black, click fn+f2 (Depending on the type of computer 
+when the screen is black, click fn+f2 (Depending on the type of computer) then go to boot and set the usb-drive to be the first in the priority order.
+then click fn+10.
 and run the Ubuntu installer, before going to lunch...
 
 ## Initial setups
@@ -33,7 +34,7 @@ and run the Ubuntu installer, before going to lunch...
     # Download Chrome from firefox browser and make it default
     sudo apt-get install guake # seems to be a better terminal than the default one
 
-## Git, Ruby on rails and Heroku
+ ## Git, Ruby on rails and Heroku
 
 ### Git
     sudo apt-get install git-core git # to install git 
