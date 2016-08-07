@@ -5,6 +5,9 @@ Linux is a great OS for developer, as MacOS and any UNIX flavor. Just avoid deve
 ### Distro selection
 I've selected [MINT](https://www.linuxmint.com/) since it appear to be a great distro these days, based on Ubuntu I've used for years and that is known to have elegant UI that is close to Windows. Also the most recent Cinammon flavor of MINT. Additionnally they code named their most recent version [Sarah](http://blog.linuxmint.com/?p=3051).
 
+we tried to install the [MINT](https://www.linuxmint.com/) but it's doesn't work.
+so we installed Ubunto.
+
 ### Installation
 
 * Download the ISO from the [Israeli mirror](http://mirror.isoc.org.il/pub/mint//stable/18/linuxmint-18-cinnamon-64bit.iso)
