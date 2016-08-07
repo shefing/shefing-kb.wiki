@@ -9,9 +9,20 @@ we tried to install the [MINT](https://www.linuxmint.com/) but it's doesn't work
 
 ### Installation
 
+* Backup your Windows 10 operating system (optional but highly recommended)
+* Open the Disk management (right click on the start menu) 
+* Shrink the Windows 10 partition to make space for Ubuntu
+* If you have more then one unallocated partition:
+* Download [easeUS] (http://www.easeus.com/partition-manager/epm-free.html)
+* If the unallocated partitions are not adjacent:
+* Select partition 1 and choose “Move/Resize Partition” to change the position of partition I and one of the unallocated spaces.
+* Drag the partition handle to the left or right to combine the 2 unallocated spaces. Then, click “OK” to go back to the main interface again.
+* When you finish with all the partitions click "Apply".  
 * Download the ISO from the [Ubunto](http://www.ubuntu.com/download/desktop)
 * Setup a bootable USB drive. This was the most tricky part. I've used [Universal USB Installer](http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/) and I had to first reformat my drive to NTFS, the extended FAT was failing the bootable enablement.
-* Once having MINT CD ready as bootable on my drive I just restarted the PC and run the MINT installer, before going to lunch...
+* Once having Ubuntu CD ready as bootable on my drive I just restarted the PC,
+when the screen is black, click fn+f2 (Depending on the type of computer 
+and run the Ubuntu installer, before going to lunch...
 
 ## Initial setups
 
