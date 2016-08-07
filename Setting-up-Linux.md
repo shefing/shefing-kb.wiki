@@ -9,7 +9,7 @@ we tried to install the [MINT](https://www.linuxmint.com/) but it's doesn't work
 
 ### Installation
 
-* Download the ISO from the [Israeli mirror](http://mirror.isoc.org.il/pub/mint//stable/18/linuxmint-18-cinnamon-64bit.iso)
+* Download the ISO from the [Ubunto](http://www.ubuntu.com/download/desktop)
 * Setup a bootable USB drive. This was the most tricky part. I've used [Universal USB Installer](http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/) and I had to first reformat my drive to NTFS, the extended FAT was failing the bootable enablement.
 * Once having MINT CD ready as bootable on my drive I just restarted the PC and run the MINT installer, before going to lunch...
 
