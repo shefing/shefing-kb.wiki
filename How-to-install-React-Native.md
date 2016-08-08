@@ -57,8 +57,8 @@ Add to your PATH (in your .zshrc) :"~/Android/Sdk/tools/:~/Android/Sdk/platform-
             android list sdk -a
 look in the list and find this lines:
 
-   6- Android SDK Build-tools, revision 23.0.3
-   7- Android SDK Build-tools, revision 23.0.2
+   6- Android SDK Build-tools, revision 23.0.3 /n
+   7- Android SDK Build-tools, revision 23.0.2 \n
    8- Android SDK Build-tools, revision 23.0.1
    9- Android SDK Build-tools, revision 23 (Obsolete)
 
