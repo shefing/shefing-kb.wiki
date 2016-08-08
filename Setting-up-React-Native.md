@@ -1,4 +1,6 @@
-# Step by step:
+This procedure is the details procedure as defined in the [React Native Getting Started](https://facebook.github.io/react-native/docs/getting-started.html)
+
+## Step by step
  To install react native you need to make sure you have in your computer:
 #1. nodeJS
          curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
