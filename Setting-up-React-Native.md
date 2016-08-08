@@ -38,6 +38,11 @@ And check your path typing:
         which studio.sh
         which android 
 ....
+###Edit the ANDRIOD_HOME
+
+On ~./zshrc write 'export ANDROID_HOME=$HOME/Android/Sdk'
+save the change.
+
 
 ## Launch Android SDK
 
@@ -84,8 +89,9 @@ check what their numbers to type:
 
 * Now you should be ok to run your React Native application!!!
 
-       cd Awesomeproject
-       emulator -avd <your emulator name>
-       react-native run-android
+      cd Awesomeproject
+
+      emulator -avd <your emulator name>
+      react-native run-android
 
  
