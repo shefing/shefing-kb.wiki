@@ -39,7 +39,7 @@ make sure you have npm package.
 open the programming and start the emalator.
 you need to order the kvm.
 
-change in the BOIS (fn+f2 when restarting the computer...),
+change in the BOIS (fn+f2 when restarting the computer...), change intel virtual technologic to unable
 
  
 ## Open react-native
