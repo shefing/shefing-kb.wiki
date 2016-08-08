@@ -23,15 +23,19 @@ This will also install the npm, the Node.js package manager.
 
 * Add to the PATH Java and Android by editing the ~/.zshrc
 
- add to PATH:"/opt/java/jdk1.8.0_102/bin:/opt/google/android-studio/bin:"
- save.
+        PATH="/opt/java/jdk1.8.0_102/bin:/opt/google/android-studio/bin:$PATH"
 
-     source .zshrc    
-     rehash
+and from the shell:         
+        source .zshrc    
+        rehash
 
- try
+And check your path typing: 
     
-       which java\ which studio.sh
+        which java
+        which studio.sh
+        which android 
+....
+
 # Open Android
 
  install:
