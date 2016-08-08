@@ -1,7 +1,9 @@
 This procedure is the details procedure as defined in the [React Native Getting Started](https://facebook.github.io/react-native/docs/getting-started.html)
 
-## Step by step
 To install react native you need to make sure you have:
+
+## Initial setup
+
 * nodeJS
 
          curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
@@ -16,16 +18,17 @@ This will also install the npm, the Node.js package manager.
         sudo tar -xvf ~/Downloads/jdk-8u102-linux-x64.tar.gz
         sudo unzip ~/Downloads/jdk1.8.0_102 -d /opt
 
-* Android
+* Android SDK and Android Studio
   Download the [Android SDK] (https://developer.android.com/studio/index.html) and extract it to the new folder: 
 
         sudo unzip ~/Downloads/android-studio-ide-143.2915827-linux.zip -d /opt
 
 * Add to the PATH Java and Android by editing the ~/.zshrc
 
-        PATH="/opt/java/jdk1.8.0_102/bin:/opt/google/android-studio/bin:$PATH"
+        PATH="/opt/java/jdk1.8.0_102/bin:/opt/google/android-studio/bin:~/Android/Sdk/tools/:~/Android/Sdk/platform-tools/:$PATH"
 
-and from the shell:         
+and from the shell: 
+        
         source .zshrc    
         rehash
 
@@ -36,29 +39,32 @@ And check your path typing:
         which android 
 ....
 
-# Open Android
+## Launch Android SDK
 
- install:
+* You will need to have the C++ runtime library so
  
        sudo apt-get install lib32stdc++6
        exec studio.sh
 
-Change in the BOIS (fn+f2 when restarting the computer...), change intel virtual technologic to unable
+* To use AVD (Android virtual Device) to simulate a device, you need the KVM virtualization tool that requires the Processor to be configured for virtualization. From the BOIS (FnF2 on the Lenovo Ideapads), go to configuration and change **intel virtual technology** to enable
 
-New you can open your emulator.
+New you can launch your emulator by running the emulator command
  
-## React-native
+## Creating the first React-native project
+
        npm install -g react-nativ-cli
        react-native init AweSomeProject
-       cd AweSomeProjec
+       cd AweSomeProject
 
-Open Andriod and choose: Tool/systemSetting/AndroidSDK:(IMAGE!)
+You will encounter several errors with missing SDK components such as
+
+* Google API 23.1: Add it directly from the Android Studio and select Tool|systemSetting|AndroidSDK and check the **Show Package Details** checkbox. Then add Google API for API 23 (Marshmallow) and Apply
+
+(IMAGE!) -- ADD PICTURE ---
 
 
-Add to your PATH (in your .zshrc) :"~/Android/Sdk/tools/:~/Android/Sdk/platform-tools/:"
+* You may encounter additional errors about Build Tools missing and then do
 
-            source ~/.zshrc
-            rehash
             android list sdk -a
 
 look in the list and find this lines:
@@ -68,18 +74,18 @@ look in the list and find this lines:
    - 8- Android SDK Build-tools, revision 23.0.1
    - 9- Android SDK Build-tools, revision 23 (Obsolete)
 
-check what thier numbers and write:
+check what their numbers to type:
 
-     - android update sdk -a -u -t 9
      - android update sdk -a -u -t 8
-     - android update sdk -a -u -t 7
-     - android update sdk -a -u -t 6
 
-and doing:
+* Then you may encounter a bug with libz.so, to solve this
 
        sudo apt-get install lib32z1
+
+* Now you should be ok to run your React Native application!!!
+
        cd Awesomeproject
        emulator -avd <your emulator name>
        react-native run-android
 
-     
+ 
