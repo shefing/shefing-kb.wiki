@@ -3,6 +3,7 @@ This procedure is the details procedure as defined in the [React Native Getting 
 ## Step by step
 To install react native you need to make sure you have:
 * nodeJS
+
          curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
          sudo apt-get install -y nodejs
          sudo apt-get install -y build-essential
