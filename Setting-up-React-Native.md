@@ -40,6 +40,7 @@ And check your path typing:
 ....
 ###Edit the ANDRIOD_HOME
 
+To save the place of Android folder you need write the Path in ANDROID_HOME
 On ~./zshrc write 'export ANDROID_HOME=$HOME/Android/Sdk'
 save the change.
 
