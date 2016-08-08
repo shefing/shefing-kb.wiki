@@ -47,6 +47,7 @@ change in the BOIS (fn+f2 when restarting the computer...),
        react-native init AweSomeProject
        cd AweSomeProjec
 
-Open Andriod and choose
+Open Andriod and choose: Tool/systemSetting/AndroidSDK:
+file:///home/sarahm/Pictures/Screenshot%20from%202016-08-08%2014-34-26.png
 
        react-native run-android
