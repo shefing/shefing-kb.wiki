@@ -14,8 +14,8 @@ make sure you have npm package.
         sudo unzip ~/Downloads/jdk1.8.0_102 -d /opt
 
 #3. Android
-    start to [downloadAndroid] (https://developer.android.com/studio/index.html).
-     move the new folder to opt:
+  start to [downloadAndroid] (https://developer.android.com/studio/index.html).
+  move the new folder to opt:
 
      sudo unzip ~/Downloads/android-studio-ide-143.2915827-linux.zip -d /opt
 
