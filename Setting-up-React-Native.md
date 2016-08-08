@@ -38,11 +38,14 @@ And check your path typing:
         which studio.sh
         which android 
 ....
-###Edit the ANDRIOD_HOME
+###SET the ANDRIOD_HOME
 
-To save the place of Android folder you need write the Path in ANDROID_HOME
+To save the place of Android folder you need set the Path in ANDROID_HOME
 
-So on the ~./zshrc write 'export ANDROID_HOME=$HOME/Android/Sdk'
+So in in ~./zshrc 
+
+    export ANDROID_HOME="$HOME/Android/Sdk"
+
 save the change.
 
 
