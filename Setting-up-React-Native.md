@@ -10,7 +10,7 @@ To install react native you need to make sure you have:
 This will also install the npm, the Node.js package manager. 
 
 *  JAVA
-   Dowload [Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html), we                   choose **Java SE Development Kit 8u102 java 64x**.
+   Download [Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html), we                   choose **Java SE Development Kit 8u102 java 64x**.
   Open the new folder (java) location and extract to /opt this way
 
         sudo tar -xvf ~/Downloads/jdk-8u102-linux-x64.tar.gz
@@ -19,7 +19,7 @@ This will also install the npm, the Node.js package manager.
 * Android
   Download the [Android SDK] (https://developer.android.com/studio/index.html) and extract it to the new folder: 
 
-     sudo unzip ~/Downloads/android-studio-ide-143.2915827-linux.zip -d /opt
+        sudo unzip ~/Downloads/android-studio-ide-143.2915827-linux.zip -d /opt
 
 * Add to the PATH Java and Android by editing the ~/.zshrc
 
