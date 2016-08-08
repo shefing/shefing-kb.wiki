@@ -1,24 +1,24 @@
-# step by step:
- to install react native you need to make sure you have in your computer:
+# Step by step:
+ To install react native you need to make sure you have in your computer:
 #1. nodeJS
          curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
          sudo apt-get install -y nodejs
          sudo apt-get install -y build-essential
 make sure you have npm package.
 #2. JAVA
-   open [java download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html), we                   choose Java SE Development Kit 8u102: java 64x.
-  open the new folder (java) location and do extract to download.
-  move this folder to opt: 
+   Open [java download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html), we                   choose Java SE Development Kit 8u102: java 64x.
+  Open the new folder (java) location and do extract to download.
+  Move this folder to opt: 
 
         sudo tar -xvf ~/Downloads/jdk-8u102-linux-x64.tar.gz
         sudo unzip ~/Downloads/jdk1.8.0_102 -d /opt
 
 #3. Android
-  start to [downloadAndroid] (https://developer.android.com/studio/index.html).
-  move the new folder to opt:
+  Start to [downloadAndroid] (https://developer.android.com/studio/index.html).
+  Move the new folder to opt:
 
      sudo unzip ~/Downloads/android-studio-ide-143.2915827-linux.zip -d /opt
-#4. order the PATH
+# Order the PATH
 
      vi .zshrc
 
@@ -31,15 +31,16 @@ make sure you have npm package.
  try
     
        which java\ which studio.sh
+# Open Android
 
  install:
  
        sudo apt-get install lib32stdc++6
        exec studio.sh
-open Android and start the emalator.
 
-change in the BOIS (fn+f2 when restarting the computer...), change intel virtual technologic to unable
+Change in the BOIS (fn+f2 when restarting the computer...), change intel virtual technologic to unable
 
+New you can open your emulator.
  
 ## React-native
        npm install -g react-nativ-cli
