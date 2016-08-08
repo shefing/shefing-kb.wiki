@@ -39,9 +39,14 @@ make sure you have npm package.
 open the programming and start the emalator.
 you need to order the kvm.
 
+change in the BOIS (fn+f2 when restarting the computer...),
+
  
 ## Open react-native
        npm install -g react-nativ-cli
        react-native init AweSomeProject
-       cd AweSomeProject
+       cd AweSomeProjec
+
+Open Andriod and choose
+
        react-native run-android
