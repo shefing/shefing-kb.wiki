@@ -9,10 +9,14 @@ make sure you have npm package.
    open [java download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html), we                   choose Java SE Development Kit 8u102: java 64x.
   open the new folder (java) location and do extract to download.
   move this folder to opt: 
+
         sudo tar -xvf ~/Downloads/jdk-8u102-linux-x64.tar.gz
+        sudo unzip ~/Downloads/jdk1.8.0_102 -d /opt
+
 #3. Android
     start to [downloadAndroid] (https://developer.android.com/studio/index.html).
      move the new folder to opt:
+
      sudo unzip ~/Downloads/android-studio-ide-143.2915827-linux.zip -d /opt
 
 ## Open react-native
