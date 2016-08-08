@@ -18,7 +18,28 @@ make sure you have npm package.
   move the new folder to opt:
 
      sudo unzip ~/Downloads/android-studio-ide-143.2915827-linux.zip -d /opt
+#4. order the PATH
 
+     vi .zshrc
+
+ add to PATH:"/opt/java/jdk1.8.0_102/bin:/opt/google/android-studio/bin:"
+ save.
+
+     source .zshrc    
+     rehash
+
+ try
+    
+       which java\ which studio.sh
+
+ install:
+ 
+       sudo apt-get install lib32stdc++6
+       exec studio.sh
+open the programming and start the emalator.
+you need to order the kvm.
+
+ 
 ## Open react-native
        npm install -g react-nativ-cli
        react-native init AweSomeProject
