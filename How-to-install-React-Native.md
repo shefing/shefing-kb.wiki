@@ -47,7 +47,31 @@ change in the BOIS (fn+f2 when restarting the computer...),
        react-native init AweSomeProject
        cd AweSomeProjec
 
-Open Andriod and choose: Tool/systemSetting/AndroidSDK:
-![h](file:///home/sarahm/Pictures/Screenshot%20from%202016-08-08%2014-34-26.png)
+Open Andriod and choose: Tool/systemSetting/AndroidSDK:(IMAGE!)
 
+
+Add to your PATH (in your .zshrc) :"~/Android/Sdk/tools/:~/Android/Sdk/platform-tools/:"
+
+            source ~/.zshrc
+            rehash
+            android list sdk -a
+look in the list and find this lines:
+
+   6- Android SDK Build-tools, revision 23.0.3
+   7- Android SDK Build-tools, revision 23.0.2
+   8- Android SDK Build-tools, revision 23.0.1
+   9- Android SDK Build-tools, revision 23 (Obsolete)
+
+check what thier numbers and write:
+
+     android update sdk -a -u -t 9
+     android update sdk -a -u -t 8
+     android update sdk -a -u -t 7
+     android update sdk -a -u -t 6
+
+
+and doing:
+
+       sudo apt-get install lib32z1
+       cd Awesomeproject
        react-native run-android
