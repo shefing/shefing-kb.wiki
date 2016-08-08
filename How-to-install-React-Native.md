@@ -1,10 +1,20 @@
 # step by step:
- to install react native you nead to make sure you have in your computer:
-1. nodeJS
-2. JAVA
-3. Android
+ to install react native you need to make sure you have in your computer:
+#1. nodeJS
+         curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
+         sudo apt-get install -y nodejs
+         sudo apt-get install -y build-essential
+make sure you have npm package.
+#2. JAVA
+   open [java download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html), we                   choose Java SE Development Kit 8u102: java 64x.
+  open the new folder (java) location and do extract to download.
+  move this folder to opt: 
+        sudo tar -xvf ~/Downloads/jdk-8u102-linux-x64.tar.gz
+#3. Android
+    start to [downloadAndroid] (https://developer.android.com/studio/index.html).
+     move the new folder to opt:
+     sudo unzip ~/Downloads/android-studio-ide-143.2915827-linux.zip -d /opt
 
-then write:
 ## Open react-native
        npm install -g react-nativ-cli
        react-native init AweSomeProject
