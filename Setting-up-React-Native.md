@@ -1,13 +1,14 @@
 This procedure is the details procedure as defined in the [React Native Getting Started](https://facebook.github.io/react-native/docs/getting-started.html)
 
 ## Step by step
- To install react native you need to make sure you have in your computer:
-#1. nodeJS
+To install react native you need to make sure you have:
+* nodeJS
          curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
          sudo apt-get install -y nodejs
          sudo apt-get install -y build-essential
-make sure you have npm package.
-#2. JAVA
+This will also install the npm, the Node.js package manager. 
+
+*  JAVA
    Open [java download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html), we                   choose Java SE Development Kit 8u102: java 64x.
   Open the new folder (java) location and do extract to download.
   Move this folder to opt: 
