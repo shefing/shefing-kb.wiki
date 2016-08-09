@@ -89,14 +89,14 @@ check what their numbers to type:
      - android update sdk -a -u -t 8
 
 * Then you may encounter a bug with libz.so, to solve this
-
-       sudo apt-get install lib32z1
+ 
+        sudo apt-get install lib32z1
 
 * Now you should be ok to run your React Native application!!!
 
-      cd Awesomeproject
+         cd Awesomeproject
 
-      emulator -avd <your emulator name>
-      react-native run-android
+         emulator -avd <your emulator name>
+         react-native run-android
 
  
