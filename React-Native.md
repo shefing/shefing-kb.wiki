@@ -14,6 +14,8 @@ About react main features that are important to know in JavaScript
 * [InputText](http://facebook.github.io/react-native/docs/handling-text-input.html) is a place to input text. Use the function onChangeText or onSubmitEditing to use text input.
 * [ScrollView](http://facebook.github.io/react-native/docs/using-a-scrollview.html) is a generic scrolling container that can host multiple components and views.
 * [ListView](http://facebook.github.io/react-native/docs/using-a-listview.html) Came to be used large lists. the ListView only renders elements that are currently showing on the screen, not all the elements at once. This saves on place of data.
+* [Networking](https://facebook.github.io/react-native/docs/network.html) Based on Web [fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch) API, or alternately on XMLHttpRequest. Supports websocket and upcoming JS7 await/asynch.
+
 
 # Javascript 6 Syntax
 
