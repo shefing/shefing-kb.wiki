@@ -15,7 +15,7 @@ About react main features that are important to know in JavaScript
 * [ScrollView](http://facebook.github.io/react-native/docs/using-a-scrollview.html) is a generic scrolling container that can host multiple components and views.
 * [ListView](http://facebook.github.io/react-native/docs/using-a-listview.html) Came to be used large lists. the ListView only renders elements that are currently showing on the screen, not all the elements at once. This saves on place of data.
 
-# JavaSscript 6 Syntax
+# Javascript 6 Syntax
 
 * [=> operator](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Functions/Arrow_functions) used to create anonymous function that is useful in defining callbacks to write compact code
 * The JS function map is a JS powerful standard function used to manipulate arrays through anonymous function
