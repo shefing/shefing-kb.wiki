@@ -5,7 +5,7 @@ Linux is a great OS for developer, as MacOS and any UNIX flavor. Just avoid deve
 ### Distro selection
 I've selected [MINT](https://www.linuxmint.com/) since it appear to be a great distro these days, based on Ubuntu I've used for years and that is known to have elegant UI that is close to Windows. Also the most recent Cinammon flavor of MINT. Additionnally they code named their most recent version [Sarah](http://blog.linuxmint.com/?p=3051).
 
-we tried to install the [MINT](https://www.linuxmint.com/) but it's doesn't work, so we installed Ubunto.
+we tried to install the [MINT](https://www.linuxmint.com/) but we encountered severe bugs at installation time, that destroyed the initial windows boot capacity on Sarah computer, so we switched over to Ubuntu.
 
 ### Installation
 
@@ -18,7 +18,7 @@ If the unallocated partitions are not adjacent:
 * Select partition 1 and choose “Move/Resize Partition” to change the position of partition I and one of the unallocated spaces.
 * Drag the partition handle to the left or right to combine the 2 unallocated spaces. Then, click “OK” to go back to the main interface again.
 When you finish with all the partitions click "Apply".  
-* Download the ISO from the [Ubunto](http://www.ubuntu.com/download/desktop)
+* Download the ISO from the [Ubuntu](http://www.ubuntu.com/download/desktop)
 * Setup a bootable USB drive. This was the most tricky part. I've used [Universal USB Installer](http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/) and I had to first reformat my drive to NTFS, the extended FAT was failing the bootable enablement.
 * Once having Ubuntu CD ready as bootable on my drive I just restarted the PC,
 when the screen is black, click fn+f2 (Depending on the type of computer) then go to boot and set the usb-drive to be the first in the priority order.
