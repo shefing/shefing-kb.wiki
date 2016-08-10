@@ -3,7 +3,8 @@ About react main features that are important to know in JavaScript
 
 * [JSX](https://facebook.github.io/react/docs/jsx-in-depth.html) is a way to insert markup (html like) into JavaScript. The interesting idea in JSX is that rather than inserting script in html (like in most web framework PHP, ASP.NET,...) they do make the JS the main thing and the markup a outcome.
 * [React components](https://facebook.github.io/react/docs/component-api.html)  that are JS classes inheriting from React Component class to render the JSX/HTML
-* [AppRegistry] (https://facebook.github.io/react-native/docs/appregistry.html) is used to define the root class that is the top level component that launch the application
+* [AppRegistry] (https://facebook.github.io/react-native/docs/appregistry.html) is used to define the root class that is the top level component that launch the application. notice: The first arg in the function AppRegistry.registerComponent must be like the name of the package, (the name that you wrote in the command: react-native init <YourName>)
+
 * Additional concepts
 
  * [Props](https://facebook.github.io/react-native/docs/props.html) are static parameters set at the component instanciation 
@@ -11,6 +12,7 @@ About react main features that are important to know in JavaScript
 * [Style] (https://facebook.github.io/react-native/docs/style.html) that are an alternative to CSS so we stay in pure JS
 * [Height and width and layout] (https://facebook.github.io/react-native/docs/height-and-width.html) based on [CSS3 Flex](http://www.w3schools.com/css/css3_flexbox.asp) that enable to control the portion of screen used by each sub-component. You can define the flex direction (= primary axis of the layout) and the distribution of the child elements (center, start, end, space around or just between sub-elements)
 * [InputText](http://facebook.github.io/react-native/docs/handling-text-input.html) is a place to input text. Use the function onChangeText or onSubmitEditing to use text input.
+* [ListView](http://facebook.github.io/react-native/docs/using-a-listview.html) 
 
 # JavaSscript 6 Syntax
 
