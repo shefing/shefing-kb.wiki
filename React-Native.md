@@ -7,8 +7,9 @@ About react main features that are important to know in JavaScript
 * Additional concepts
 
  * [Props](https://facebook.github.io/react-native/docs/props.html) are static parameters set at the component instanciation 
- * [State](https://facebook.github.io/react-native/docs/state.html) are dynamic paramters that are changed within the class
- * [Style] (https://facebook.github.io/react-native/docs/style.html) that are an alternative to CSS so we stay in pure JS
+ * [State](https://facebook.github.io/react-native/docs/state.html) are dynamic paramters that are changed within the class via setState() function
+* [Style] (https://facebook.github.io/react-native/docs/style.html) that are an alternative to CSS so we stay in pure JS
+* [Height and width] (https://facebook.github.io/react-native/docs/height-and-width.html) based on [CSS3 Flex](http://www.w3schools.com/css/css3_flexbox.asp) that enable to control the portion of screen used by each sub-component
 
 # Tools
 * [React Web Player](http://dabbott.github.io/react-native-web-player/) enables to write RN code on the browser and to see the result on a dummy device simulator
