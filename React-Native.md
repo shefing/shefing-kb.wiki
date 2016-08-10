@@ -15,7 +15,7 @@ About react main features that are important to know in JavaScript
 # JavaSscript 6 Syntax
 
 * [=> operator](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Functions/Arrow_functions) used to create anonymous function that is useful in defining callbacks to write compact code
-* The JS function map is a way to change array by anonymous type.
+* The JS function map is a JS powerful standard function used to manipulate arrays through anonymous function
 
 # Tools
 * [React Web Player](http://dabbott.github.io/react-native-web-player/) enables to write RN code on the browser and to see the result on a dummy device simulator.
