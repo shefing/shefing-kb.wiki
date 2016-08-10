@@ -12,10 +12,10 @@ About react main features that are important to know in JavaScript
 * [Height and width and layout] (https://facebook.github.io/react-native/docs/height-and-width.html) based on [CSS3 Flex](http://www.w3schools.com/css/css3_flexbox.asp) that enable to control the portion of screen used by each sub-component. You can define the flex direction (= primary axis of the layout) and the distribution of the child elements (center, start, end, space around or just between sub-elements)
 * [InputText](http://facebook.github.io/react-native/docs/handling-text-input.html) is a place to input text. Use the function onChangeText or onSubmitEditing to use text input.
 
-# Syntax
+# JavaSscript 6 Syntax
 
-*[function](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Functions/Arrow_functions) write by Anonymous type. Anonymous type is 
-*the function map is a way to change array by anonymous type.
+* [=> operator](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Functions/Arrow_functions) used to create anonymous function that is useful in defining callbacks to write compact code
+* The JS function map is a way to change array by anonymous type.
 
 # Tools
 * [React Web Player](http://dabbott.github.io/react-native-web-player/) enables to write RN code on the browser and to see the result on a dummy device simulator.
