@@ -29,3 +29,6 @@ About react main features that are important to know in JavaScript
 # Libraries
 * [Lowdash](lowdash.com) A modern JavaScript utility library delivering modularity, performance, & extras, with arrays,
 numbers, objects, strings, etc.
+
+notice:
+React can either render: HTML tags and React component, HTML tag must beggin with a lower-case vs.  React compenent that must beggin with upper-case latter.
