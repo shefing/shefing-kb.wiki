@@ -35,4 +35,4 @@ numbers, objects, strings, etc.
 
 #  Learning resources
 
-* [React native playground] (https://rnplay.org/) - excellent react native code simple
+* [React native playground] (https://rnplay.org/) - excellent react native code samples
