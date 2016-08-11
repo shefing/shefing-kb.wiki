@@ -33,3 +33,6 @@ React can either render: HTML tags and React component, HTML tag must beggin wit
 * [Lowdash](lowdash.com) A modern JavaScript utility library delivering modularity, performance, & extras, with arrays,
 numbers, objects, strings, etc.
 
+#  Learning resources
+
+*[React native playground] (https://rnplay.org/) excellent react native code simple
