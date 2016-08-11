@@ -17,10 +17,14 @@ About react main features that are important to know in JavaScript
 * [Networking](https://facebook.github.io/react-native/docs/network.html) Based on Web [fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch) API, or alternately on XMLHttpRequest. Supports websocket and upcoming JS7 await/asynch.
 
 
-# Javascript 6 Syntax
+# Javascript 6 Syntax and Libraries
 
 * [=> operator](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Functions/Arrow_functions) used to create anonymous function that is useful in defining callbacks to write compact code
 * The JS function map is a JS powerful standard function used to manipulate arrays through anonymous function
 
 # Tools
 * [React Web Player](http://dabbott.github.io/react-native-web-player/) enables to write RN code on the browser and to see the result on a dummy device simulator.
+
+# Libraries
+* [Lowdash](lowdash.com) A modern JavaScript utility library delivering modularity, performance, & extras, with arrays,
+numbers, objects, strings, etc.
