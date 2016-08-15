@@ -7,6 +7,6 @@ We take knowledge very seriously and we want to summarize here all we've learn i
 ### [[Setting up React Native]]
 ## Development technologies
 ### [[React Native]]
-
+### [[Android (native) development]]
 ## Open source tools
 ### [[Jekyll for static sites]]
