@@ -36,4 +36,4 @@ numbers, objects, strings, etc.
 #  Learning resources
 
 * [React native Playground] (https://rnplay.org/) - excellent react native code samples
-* [lecture] (https://www.youtube.com/watch?v=KWEhFWm0SL8) -good lecture about the basic of react native from Bonnie Eisenman.
+* [React native Overview] (https://www.youtube.com/watch?v=KWEhFWm0SL8) -good lecture about the basic of react native from Bonnie Eisenman.
