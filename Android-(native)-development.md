@@ -15,6 +15,7 @@ Android apps are composed of components and there are 4 types of components:
 
 Components are activated through [Intents](https://developer.android.com/reference/android/content/Intent.html) that are asynchronous messages sent from a component to another components (Note that Content Providers don't work with Intent but with [Content resolver](https://developer.android.com/reference/android/content/ContentResolver.html)). The intent define the activity or the service (or the announcement being broadcasted) and a URI to the data to act on. Each component type has its own may to be activated through intents. See more in [Intents and Intent filters](https://developer.android.com/guide/components/intents-filters.html). 
 
+Implicit intents are intents that are routed by the OS to applications that declared through intent filters that they can handle this type of intent. This enable the OS to route email compose to one more more apps that declared (in the manifest file below) in the intent filter node their capacity to handle specific actions.
 
 ### Manifest
 
