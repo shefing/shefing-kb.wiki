@@ -10,5 +10,6 @@ We take knowledge very seriously and we want to summarize here all we've learn i
 #### [[Debugging in react native]]
 ### Android (native) development
 #### [[Android development fundamentals]]
+#### [[Game development: interaction with game controller]]
 ## Open source tools
 ### [[Jekyll for static sites]]
