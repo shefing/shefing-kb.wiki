@@ -6,7 +6,7 @@ We take knowledge very seriously and we want to summarize here all we've learn i
 ### [[Setting up Linux]]
 ### [[Setting up React Native]]
 ## Development technologies
-### [[React Native]] tutorial
+### [[React Native]] overview
 #### [[Debugging in react native]]
 ### [[Android (native) development]]
 ## Open source tools
