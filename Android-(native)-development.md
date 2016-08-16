@@ -25,4 +25,6 @@ It's an XML file that declares all components of the application, and additional
 * The hardware and software features used or required by the app, such as a camera, bluetooth services, or a multitouch screen.
 * Libraries used by the app (e.g. Google map APIs
 
+### App resources
 
+Static files such as icon, images, videos, audios used by the application
