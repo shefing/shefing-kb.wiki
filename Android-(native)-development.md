@@ -1,8 +1,14 @@
-# [Application Fundamentals](https://developer.android.com/guide/components/fundamentals.html) 
+## [Application Fundamentals](https://developer.android.com/guide/components/fundamentals.html) 
 It is a very useful page to understand the Android architecture and the fundamental differences with a classic linux system. Here are the most important issues
-* Android system implements the principle of least privilege, 
-** Each app is running under its own user that is created dynamically so only the app can access the app files and not the other apps. 
-** Each app runs within its own JVM for isolation
-** But two different apps can share the same user (and therefore the same file access) and run within the same process (JVM?) if they are signed with the same security certificate
+### Least privilege 
+Android system implements the principle of least privilege, 
+* Each app is running under its own user that is created dynamically so only the app can access the app files and not the other apps. 
+* Each app runs within its own JVM for isolation
+* But two different apps can share the same user (and therefore the same file access) and run within the same process (JVM?) if they are signed with the same security certificate
 
-
+### Components
+Android apps are composed of components and there are 4 types of components:
+* Activities: Interactive components that are related to a user view. One application can be composed of multiple activities and authorised applications can also access other application activities (E.g. Camera app can open a compose email activity). See [Activities developer guide](https://developer.android.com/guide/components/activities.html) for details
+*  Services: Non interactive components running in the background, to perform tasks such as playing music in the background or accessing data over the internet w/o blocking the user. See [Services developer guide](https://developer.android.com/guide/components/services.html) for details
+* Content providers: that are components to access data such as Contacts content providers that is part of the OS. Content providers expose API's to one or more apps and manage contents via local files, SQLlite, Cloud resources, ... See more in [Content providers developer guide] (https://developer.android.com/guide/topics/providers/content-providers.html).
+* Broadcast receiver: Broadcasts are events fired by the OS or by apps to announce other apps that an event occur (screen turned off, battery low, ...) and the receivers are components to handle those broadcasts. They are not related to views but can open notifications to notify the user so they are partially interactive. 
