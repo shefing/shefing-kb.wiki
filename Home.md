@@ -8,6 +8,7 @@ We take knowledge very seriously and we want to summarize here all we've learn i
 ## Development technologies
 ### [[React Native]] overview
 #### [[Debugging in react native]]
-### [[Android (native) development]]
+### Android (native) development
+#### [[Android development fundamentals]]
 ## Open source tools
 ### [[Jekyll for static sites]]
