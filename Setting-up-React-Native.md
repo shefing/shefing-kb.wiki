@@ -1,5 +1,3 @@
-This procedure is the details procedure as defined in the [React Native Getting Started](https://facebook.github.io/react-native/docs/getting-started.html)
-
 To install react native you need to make sure you have:
 
 ## Initial setup
@@ -99,4 +97,4 @@ check what their numbers to type:
          emulator -avd <your emulator name>
          react-native run-android
 
- 
+## Resources:  [React Native Getting Started](https://facebook.github.io/react-native/docs/getting-started.html)
