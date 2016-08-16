@@ -1,10 +1,22 @@
-# ...
+## Read in [Debugging guide](http://facebook.github.io/react-native/docs/debugging.html)
 
-The debugger of react native use google chrome to debugging. (F12 in google chrome)
+## Errors, Warnings and Logs
 
- choose: Debug JS remotely, go to google chrome in your computer, click F12, and use google chrome tool to debug your app.
+* Error will open what is called a Redbox in full screen using 
 
-Another debugger is to use console.log, in your source write console.log(string str), then read it in the console of google chrome.
+        console.error()
 
-You can use console.warn(string) to show the customer the warning in a small yellow warning window, or console.error(string) to show the error in full screen, red error window.
+* Warning will open Yellow small boxes on the app using
 
+        console.warn() 
+
+* Logs can also be issued, and will be visible only from the Chrome console when debugging the app.
+
+        console.log(string str)
+
+
+## Chrome debugging
+
+We can debug a react native app using Chrome debugger (F12 in google chrome).
+* From the device (or the emulator), when the app is running click Ctrl^M (or Command D in iOS) to launch the in-app developer menu and select Debug JS remotely. It will open chrome against react native local server on your computer.
+* From Chrome, enter the chrome debugger, you will see the app JS code and will be able to debug it!!!
