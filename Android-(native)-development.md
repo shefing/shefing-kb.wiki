@@ -14,3 +14,14 @@ Android apps are composed of components and there are 4 types of components:
 * Broadcast receiver: Broadcasts are events fired by the OS or by apps to announce other apps that an event occur (screen turned off, battery low, ...) and the receivers are components to handle those broadcasts. They are not related to views but can open notifications to notify the user so they are partially interactive. 
 
 Components are activated through [Intents](https://developer.android.com/reference/android/content/Intent.html) that are asynchronous messages sent from a component to another components (Note that Content Providers don't work with Intent but with [Content resolver](https://developer.android.com/reference/android/content/ContentResolver.html)). The intent define the activity or the service (or the announcement being broadcasted) and a URI to the data to act on. Each component type has its own may to be activated through intents. See more in [Intents and Intent filters](https://developer.android.com/guide/components/intents-filters.html). 
+
+
+### Manifest
+
+It's an XML file that declares all components of the application, and additional app specificities:
+* User permission required for running the app
+* API level to run the app
+* The hardware and software features used or required by the app, such as a camera, bluetooth services, or a multitouch screen.
+* Libraries used by the app (e.g. Google map APIs
+
+
