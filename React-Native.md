@@ -37,6 +37,7 @@ numbers, objects, strings, etc.
 
 If you run and build your app previous you need to find the apk and use the command adb install <ApkName>, otherwise you need to use the command react-native run-andorid to run and build your app
 
+
 #  Learning resources
 
 * [React native Overview] (https://www.youtube.com/watch?v=KWEhFWm0SL8) -good lecture about the basic of react native from Bonnie Eisenman.
