@@ -61,8 +61,8 @@ New you can launch your emulator by running the emulator command
 ## Creating the first React-native project
 
        npm install -g react-nativ-cli
-       react-native init AweSomeProject
-       cd AweSomeProject
+       react-native init <Your project name>
+       cd <Your project name>
 
 You will encounter several errors with missing SDK components such as
 
@@ -92,7 +92,7 @@ check what their numbers to type:
 
 * Now you should be ok to run your React Native application!!!
 
-         cd Awesomeproject
+         cd <Your project name>
 
          emulator -avd <your emulator name>
          react-native run-android
