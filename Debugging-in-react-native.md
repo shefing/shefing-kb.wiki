@@ -20,7 +20,9 @@ We can debug a react native app using Chrome debugger (F12 in google chrome).
 
 ## Additional valuable functionality of in-app developer menu
 
-* Enable live reload to shorten the edit, deploy, run cycle to just edit, run!! Read more about [Hot reloading](https://facebook.github.io/react-native/blog/2016/03/24/introducing-hot-reloading.html) 
+* Enable live reload to shorten the edit, deploy, run cycle to just edit and run without build deploy
+* Enable hot reload this is one step more ambitious: edit and the currently running app, within its context (including authentication and more) will get the new code. Take into account that it's work most of the cases but not all, so do a full reload when it does not work.
+Read more about [Hot reloading](https://facebook.github.io/react-native/blog/2016/03/24/introducing-hot-reloading.html) 
 * Systrace...
 
 ## Resources: [React Native Debugging guide](http://facebook.github.io/react-native/docs/debugging.html)
