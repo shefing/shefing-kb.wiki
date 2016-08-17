@@ -12,6 +12,8 @@
 
         console.log(string str)
 
+Note: we did not succeed to see our logs using log-android, it worked for us only via Chrome....
+
 ## Chrome debugging
 
 We can debug a react native app using Chrome debugger (F12 in google chrome).
