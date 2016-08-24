@@ -97,4 +97,9 @@ check what their numbers to type:
          emulator -avd <your emulator name>
          react-native run-android
 
+## Make it easy to use react native in shell
+Add react-native to the plugins in zshrc
+
+      plugins=(git react-native adb heroku ruby rails rake postgres rvm node npm sublime brew  history  osx)
+
 ## Resources:  [React Native Getting Started](https://facebook.github.io/react-native/docs/getting-started.html)
