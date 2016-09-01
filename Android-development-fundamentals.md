@@ -1,12 +1,11 @@
-## [Application Fundamentals](https://developer.android.com/guide/components/fundamentals.html) 
 It is a very useful page to understand the Android architecture and the fundamental differences with a classic linux system. Here are the most important issues
-### Least privilege 
+## Least privilege 
 Android system implements the principle of least privilege, 
 * Each app is running under its own user that is created dynamically so only the app can access the app files and not the other apps. 
 * Each app runs within its own JVM for isolation
 * But two different apps can share the same user (and therefore the same file access) and run within the same process (JVM?) if they are signed with the same security certificate
 
-### Components
+## Components
 Android apps are composed of components and there are 4 types of components:
 * Activities: Interactive components that are related to a user view. One application can be composed of multiple activities and authorised applications can also access other application activities (E.g. Camera app can open a compose email activity). See [Activities developer guide](https://developer.android.com/guide/components/activities.html) for details
 *  Services: Non interactive components running in the background, to perform tasks such as playing music in the background or accessing data over the internet w/o blocking the user. See [Services developer guide](https://developer.android.com/guide/components/services.html) for details
@@ -17,7 +16,7 @@ Components are activated through [Intents](https://developer.android.com/referen
 
 Implicit intents are intents that are routed by the OS to applications that declared through intent filters that they can handle this type of intent. This enable the OS to route email compose to one more more apps that declared (in the manifest file below) in the intent filter node their capacity to handle specific actions.
 
-### Manifest
+## Manifest
 
 It's an XML file that declares all components of the application, and additional app specificities:
 * User permission required for running the app
@@ -25,6 +24,14 @@ It's an XML file that declares all components of the application, and additional
 * The hardware and software features used or required by the app, such as a camera, bluetooth services, or a multitouch screen.
 * Libraries used by the app (e.g. Google map APIs
 
-### App resources
+## App resources
 
 Static files such as icon, images, videos, audios used by the application
+
+## Build system
+* [Graddle](https://gradle.org/getting-started-android-build/)  has been selected to be the build system for android
+* They have a graddlew wrapper that download graddle and all dependencies...
+
+## Learning Resources
+* [Application Fundamentals](https://developer.android.com/guide/components/fundamentals.html) 
+* 
