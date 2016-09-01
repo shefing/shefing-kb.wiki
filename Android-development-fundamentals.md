@@ -34,4 +34,5 @@ Static files such as icon, images, videos, audios used by the application
 
 ## Learning Resources
 * [Application Fundamentals](https://developer.android.com/guide/components/fundamentals.html) 
-* 
+* [Udacity classrooms on graddle] (https://classroom.udacity.com/courses/ud867/lessons/3968239469/concepts/42983789820923) 
+
