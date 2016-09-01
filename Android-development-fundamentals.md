@@ -30,7 +30,10 @@ Static files such as icon, images, videos, audios used by the application
 
 ## Build system
 * [Graddle](https://gradle.org/getting-started-android-build/)  has been selected to be the build system for android
-* They have a graddlew wrapper that download graddle and all dependencies...
+* They have a graddlew wrapper that is a shell script download itself with  and all dependencies...
+* Very cross platform, nice scripting language
+** Task that deals with action, input, output and dependencies
+** Dependencies: other tasks 
 
 ## Learning Resources
 * [Application Fundamentals](https://developer.android.com/guide/components/fundamentals.html) 
