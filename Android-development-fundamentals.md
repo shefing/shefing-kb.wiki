@@ -34,6 +34,7 @@ Static files such as icon, images, videos, audios used by the application
 * Very cross platform, nice scripting language
 ** Task that deals with action, input, output and dependencies
 ** Dependencies: other tasks 
+* Daemon to avoid launching a JVM every build. Used by Studio and can be used also for command line.
 
 ## Learning Resources
 * [Application Fundamentals](https://developer.android.com/guide/components/fundamentals.html) 
