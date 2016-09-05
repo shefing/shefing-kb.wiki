@@ -11,5 +11,5 @@ We take knowledge very seriously and we want to summarize here all we've learn i
 ### Android (native) development
 #### [[Android development fundamentals]]
 #### [[Game development: interaction with game controller]]
-## Open source tools
+## Open source projects
 ### [[Jekyll for static sites]]
