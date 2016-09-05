@@ -7,7 +7,7 @@ We take knowledge very seriously and we want to summarize here all we've learn i
 ### [[Setting up React Native]]
 ## Tools
 ### [[Gulp]]
-### [[Git]]
+### [[Git Version Control]]
 ## Development technologies
 ### [[React Native]] overview
 #### [[Debugging in react native]]
