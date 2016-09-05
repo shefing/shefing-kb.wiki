@@ -5,7 +5,7 @@ We take knowledge very seriously and we want to summarize here all we've learn i
 ## Setups
 ### [[Setting up Linux]]
 ### [[Setting up React Native]]
-###[[]]
+###[[Setting up authenticating Github]]
 ## Tools
 ### [[Gulp]]
 ### [[Git Version Control]]
