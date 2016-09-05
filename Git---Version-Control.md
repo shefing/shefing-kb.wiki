@@ -1,0 +1,140 @@
+#What is GIT?
+
+[Git](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository) is a version control system that is used for software development and other version control tasks.
+In Git clients don’t just check out the latest snapshot of the files: they fully mirror the repository. Thus if any server dies, and these systems were collaborating via it, any of the client repositories can be copied back up to the server to restore it. Every clone is really a full backup of all the data.
+
+### Daily operations
+
+* **git init**- Create an empty Git repository or reinitialize an existing one.
+
+* **git clone**- Clone a repository into a new directory.
+
+`syntax: git clone [url] [optional: new-name]`
+
+For example, if you want to clone the Git linkable library called web-countries, you can do so like this:
+
+`git clone https://github.com/sarahmarciano/web-countries.git`
+
+If you want to clone the repository into a directory named something other than “libgit2”, you can specify that                  as the next command-line option:
+
+`git clone https://github.com/sarahmarciano/web-countries.git my-web-countries`
+
+* **git status**- Show the working tree status.
+
+The main tool you use to determine which files are in which state is the git status command.
+
+
+`syntax: git status`
+
+For example:
+
+     git status
+     On branch second
+     Untracked files:
+     (use "git add <file>..." to include in what will be committed)
+
+	    css/
+	    gulpfile.js
+	    index.html
+	    node_modules/
+	    package.json
+	    styles.scss
+
+    nothing added to commit but untracked files present (use "git add" to track)
+
+* **git add**- Transform a file to be staged.
+
+The git add command save the changes of the modified files but still don't add it to the local repository. 
+
+`syntax: git add [file-name]`
+
+For example:
+
+    cat > README.md
+    git add README
+
+if you want to update all the modified files you can write `git add *`
+
+For example:
+
+    cat > REmaster`
+    cat > new-file.md
+    git add *
+
+and it's transforms the both files to be staged.
+
+* **git commit**- Record changes to the repository.
+For doing the git commit command your files must be staged, otherwise all the unstaged file won’t go into this commit.
+
+`syntax: git commit [optional: -m]`
+
+`git commit` 
+
+In this case the default commit message contains the latest output of the git status command.
+If you want to enter your own message use the -m flag, for example:
+
+`git commit -m "Thts is my first commit"`
+
+Here the message will be: "This is mt first commit"
+
+* **git push**- Push commits made on your local branch to a remote repository.
+
+The git push command push your local changes to your online repository.
+
+`syntax: git push [REMOTENAME] [BRANCHNAME]`
+
+For example:
+
+`git push origin master`
+
+* **git branch**- List all the branches.
+
+List all the branches of your local repository and and show you the branch that you are on.
+
+`syntax: git branch`
+
+For example:
+
+    git branch
+      master
+    * second
+
+* **git checkout**- Switch branches or create new branches.
+
+The git checkout command switch branches, if you add the b flag the command will create a new branch and switch to the new branch.
+
+`syntax: git checkout [optional: -b] [branch-name]`
+
+For example:
+
+    git branch
+      master
+    * second
+    git checkout master
+    Switched to branch 'master'
+    Your branch is up-to-date with 'origin/master'.
+
+Or to create a new branch:
+
+    git checkout -b third
+    Switched to a new branch 'third'
+    git branch           
+      master
+      second
+    * third
+
+* **git merge**-  Join two or more development histories together
+
+The git merge command join a branch to the master branch.
+
+Before you are running the git merge command you have to check out the branch you wish to merge into.
+
+`syntax: git merge [branch-name]`
+
+for e
+
+
+
+* **git pull --rebase**
+
+
