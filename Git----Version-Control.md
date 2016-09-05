@@ -1,11 +1,25 @@
 #What is GIT?
 
 [Git](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository) is a version control system that is used for software development and other version control tasks.
-In Git clients don’t just check out the latest snapshot of the files: they fully mirror the repository. Thus if any server dies, and these systems were collaborating via it, any of the client repositories can be copied back up to the server to restore it. Every clone is really a full backup of all the data.
+In Git, clients don’t just check out the latest snapshot of the files: they fully mirror the repository. Thus if any server dies, and these systems were collaborating via it, any of the client repositories can be copied back up to the server to restore it. Every clone is really a full backup of all the data.
 
 ### Daily operations
 
-* **git init**- Create an empty Git repository or reinitialize an existing one.
+* **git init**- Create an empty Git repository.
+
+The git init command creates a new subdirectory named .git that contains all of your necessary repository files. 
+
+`syntax: git init`
+
+If you want to start version-controlling existing files, you should probably begin tracking those files and do an initial commit. You can accomplish that with a few git add commands that specify the files you want to track, followed by a git commit:
+
+    cat > new
+    hello this is a test
+    git add new
+    git commit -m "hi"   
+     [master (root-commit) de22d87] hi
+     1 file changed, 1 insertion(+)
+     create mode 100644 new1
 
 * **git clone**- Clone a repository into a new directory.
 
@@ -131,9 +145,20 @@ Before you are running the git merge command you have to check out the branch yo
 
 `syntax: git merge [branch-name]`
 
-for e
+For example:
 
+    git:(master) ls
+       css  gulpfile.js  index.html  new  node_modules  package.json  README.md  styles.scss
 
+    git:(master) git merge second
+       Merge made by the 'recursive' strategy.
+       f | 1 +
+       1 file changed, 1 insertion(+)
+       create mode 100644 f
+    git:(master) ls
+    css  f	gulpfile.js  index.html  new  node_modules  package.json  README.md  styles.scss
+
+You can see there the file f that was added to the master branch.
 
 * **git pull --rebase**
 
