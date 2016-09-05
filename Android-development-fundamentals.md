@@ -31,9 +31,10 @@ Static files such as icon, images, videos, audios used by the application
 ## Build system
 * [Graddle](https://gradle.org/getting-started-android-build/)  has been selected to be the build system for android
 * They have a graddlew wrapper that is a shell script download itself with  and all dependencies...
-* Very cross platform, nice scripting language
+* Very cross platform, powerful scripting language, based on [Groovy](http://www.groovy-lang.org/), with closure, delegates,..
+* Declarative orientation but full functional power of groovy underneath
 ** Task that deals with action, input, output and dependencies
-** Dependencies: other tasks 
+** Dependencies are very smart with ability to ShouldRunBefore/After and MustRunBefore/After, FinalizedBy
 * Daemon to avoid launching a JVM every build. Used by Studio and can be used also for command line.
 
 ## Learning Resources
