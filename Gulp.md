@@ -58,4 +58,4 @@ Out of these four functions, the first three are absolutely essential for any Gu
 
 [Gulp-uglify](https://www.npmjs.com/package/gulp-uglify) - This plugin will minify your code by removing extra whitespace and other stuff that only matter to a human reader, not the browser. Pipe in the files you want it to operate on like normal.
  
-Gulp have many additional plugins, look at [gulp plugins](http://gulpjs.com/plugins/) 
+Gulp have many additional plugins, to more explanation look at [gulp plugins](http://gulpjs.com/plugins/).
