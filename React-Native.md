@@ -17,7 +17,7 @@ About react main features that are important to know in JavaScript
  * [Networking](https://facebook.github.io/react-native/docs/network.html) Based on Web [fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch) API, or alternately on XMLHttpRequest. Supports websocket and upcoming JS7 await/asynch.
 
 # Weird things to know
-React can either render: HTML tags and React component, HTML tag must beggin with a lower-case vs.  React compenent that must beggin with upper-case latter.
+React can either render: HTML tags and React component, HTML tag must begin with a lower-case vs.  React compenent that must begin with upper-case letter.
 
 
 # Javascript 6 Syntax and Libraries
