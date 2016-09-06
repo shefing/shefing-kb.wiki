@@ -52,7 +52,7 @@ save the change.
 * You will need to have the C++ runtime library so
  
            sudo apt-get install lib32stdc++6
-       exec studio.sh
+           exec studio.sh
 
 * To use AVD (Android virtual Device) to simulate a device, you need the KVM virtualization tool that requires the Processor to be configured for virtualization. From the BOIS (FnF2 on the Lenovo Ideapads), go to configuration and change **intel virtual technology** to enable
 
