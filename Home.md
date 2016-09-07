@@ -7,8 +7,9 @@ We take knowledge very seriously and we want to summarize here all we've learn i
 ### [[Setting up React Native]]
 ###[[Setting up authenticating Github]]
 ## Tools
-### [[Gulp]]
 ### [[Git Version Control]]
+### [[Gulp]]
+### [[Postman]]
 ## Development technologies
 ### [[React Native]] overview
 #### [[Debugging in react native]]
