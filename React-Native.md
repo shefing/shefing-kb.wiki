@@ -30,7 +30,7 @@ React can either render: HTML tags and React component, HTML tag must begin with
 * [React Web Player](http://dabbott.github.io/react-native-web-player/) enables to write RN code on the browser and to see the result on a dummy device simulator.
 
 # Libraries
-* [Lowdash](https://lodash.com/) A modern JavaScript utility library delivering modularity, performance, & extras, with arrays,
+* [Lodash](https://lodash.com/) A modern JavaScript utility library delivering modularity, performance, & extras, with arrays,
 numbers, objects, strings, etc.
 
 # Auto display
