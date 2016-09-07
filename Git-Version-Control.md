@@ -160,6 +160,5 @@ For example:
 
 You can see there the file f that was added to the master branch.
 
-* **git pull --rebase**
-
+* **git pull --rebase** - Merging upstream changes into your local repository is a common task in Git-based collaboration workflows.
 
