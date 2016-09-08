@@ -10,7 +10,7 @@ We take knowledge very seriously and we want to summarize here all we've learn i
 ### [[Git Version Control]]
 ### [[Gulp]]
 ### [[Postman]]
-###[[npm : NodeJs Package Manager]]
+###[[npm :  NodeJs Package Manager]]
 ## Development technologies
 ### [[React Native]] overview
 #### [[Debugging in react native]]
