@@ -39,7 +39,7 @@ If you run and build your app previous you need to find the apk and use the comm
 
 
 #  Learning resources
-
+* [React native Documentation](https://facebook.github.io/react-native/docs/getting-started.html)
 * [React native Overview] (https://www.youtube.com/watch?v=KWEhFWm0SL8) -good lecture about the basic of react native from Bonnie Eisenman.
 * [Thinking in React] (https://facebook.github.io/react/docs/thinking-in-react.html)
 * [React native Playground] (https://rnplay.org/) - excellent react native code samples
