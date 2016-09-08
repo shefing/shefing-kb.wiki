@@ -161,5 +161,6 @@ For example:
 You can see there the file f that was added to the master branch.
 
 * **git pull --rebase** - Merging upstream changes into your local repository is a common task in Git-based collaboration workflows.
-`syntax: git pull [options] [<repository> [<refspec>…​]]`
+`syntax: git pull [options] [<repository> [<refspec>…​]]` 
+--rebase  - Reapply commits on top of another base tip.
 
