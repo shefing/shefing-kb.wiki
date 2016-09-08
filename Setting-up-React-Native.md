@@ -102,4 +102,5 @@ Add react-native to the plugins in zshrc
 
       plugins=(git react-native adb heroku ruby rails rake postgres rvm node npm sublime brew  history  osx)
 
-## Resources:  [React Native Getting Started](https://facebook.github.io/react-native/docs/getting-started.html)
+## Resources: 
+* [React Native Getting Started](https://facebook.github.io/react-native/docs/getting-started.html)
