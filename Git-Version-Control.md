@@ -12,7 +12,7 @@ Git branches are very efficient and enable us to develop within branches with no
 With [Github](www.github.com) and other Git repositories on the cloud, it is easy to involve many stakeholders from everywhere. 
 
 ### Git is used by most famous open source project
-You will find in [Github](www.github.com) most of the big open source projects. [React-native](https://github.com/facebook/react-native), [AngularJS](https://github.com/angular/angular), [redux](https://github.com/reactjs/redux) ...
+You will find in [Github](www.github.com) most of the big open source projects. [React-native](https://github.com/facebook/react-native), [AngularJS](https://github.com/angular/angular), [redux](https://github.com/reactjs/redux)...
 
 
 ### Most common operations
