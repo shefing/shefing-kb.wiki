@@ -1,47 +1,49 @@
-## What is GIT?
+# What is GIT?
 
-[Git](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository) is a version control system, likely the most popular one these days, used by many open source projects. Git is great for for many reasons, here are the main ones
+[Git](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository) is a version control system, likely the most popular one these days, used by many open source projects. The most interesting aspect of Git is its 
+Git is great for for many reasons, here are the main ones:
 
+Make sure you have the [Oh-myzshell git plugin](https://github.com/robbyrussell/oh-my-zsh) installed and that you have of course git installed as well.
+
+# Why GIT?
 ### Git is safe
 In Git, clients don’t just check out the latest snapshot of the files but they fully mirror the repository. Thus if any server dies, and these systems were collaborating via it, any of the client repositories can be copied back up to the server to restore it. Every clone is really a full backup of all the data. Also, within the  `.git/object/pack` Git is saving all the data, so just do not delete the  `.git directory`  when you do not see your data.
 
 ### Git is great for parallel programming
 Git branches are very efficient and enable us to develop within branches with no difficulties and no overhead. Easy to create a branch, easy to merge it. 
 
-### Git is easy for collaboration 
+### Git is excellent for collaboration 
 With [Github](www.github.com) and other Git repositories on the cloud, it is easy to involve many stakeholders from everywhere. 
 
 ### Git is used by most famous open source project
 You will find in [Github](www.github.com) most of the big open source projects. [React-native](https://github.com/facebook/react-native), [AngularJS](https://github.com/angular/angular), [redux](https://github.com/reactjs/redux)...
 
+## Using Git
 
-### Most common operations
+### Creating or cloning a repository
+You first need to decide if you want to clone an existing project Git repository (e.g from github) or you're starting a new project and create a new local repository that will be then pushed to github (or some other cloud Git repository).
 
-* **git init**- Create an empty Git repository.
+#### Create an empty Git repository: `git init`
 
-The git init command creates a new subdirectory named .git that contains all of your necessary repository files. 
-
-`syntax: git init`
+The `git init` command creates a new git repository that is implemented via the hidden subdirectory `.git` that is the database of the git repository
 
 If you want to start version-controlling existing files, you should probably begin tracking those files and do an initial commit. You can accomplish that with a few git add commands that specify the files you want to track, followed by a git commit:
 
-    cat > new
-    hello this is a test
-    git add new
-    git commit -m "hi"   
-     [master (root-commit) de22d87] hi
+    cat > README.md 
+    This will be the README file for my new project, using the markdown syntax ^D
+    git add README.md
+    git commit -m "README file"   
+     [master (root-commit) de22d87] README file
      1 file changed, 1 insertion(+)
      create mode 100644 new1
 
-* **git clone**- Clone a repository into a new directory.
+#### Cloning an existing Git repository: `git clone`
 
-`syntax: git clone [url] [optional: new-name]`
-
-For example, if you want to clone the Git linkable library called web-countries, you can do so like this:
+For example, if you want to clone the Git web-countries:
 
 `git clone https://github.com/sarahmarciano/web-countries.git`
 
-If you want to clone the repository into a directory named something other than “libgit2”, you can specify that                  as the next command-line option:
+If you want to clone the repository into a directory named “my-web-countries”:
 
 `git clone https://github.com/sarahmarciano/web-countries.git my-web-countries`
 
