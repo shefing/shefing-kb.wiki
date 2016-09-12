@@ -6,33 +6,33 @@ Git is great for for many reasons, here are the main ones:
 Make sure you have the [Oh-myzshell git plugin](https://github.com/robbyrussell/oh-my-zsh) installed and that you have of course git installed as well.
 
 # Why GIT?
-### Git is safe
+## Git is safe
 In Git, clients don’t just check out the latest snapshot of the files but they fully mirror the repository. Thus if any server dies, and these systems were collaborating via it, any of the client repositories can be copied back up to the server to restore it. Every clone is really a full backup of all the data. Also, within the  `.git/object/pack` Git is saving all the data, so just do not delete the  `.git directory`  when you do not see your data.
 
-### Git is great for parallel programming
+## Git is great for parallel programming
 Git branches are very efficient and enable us to develop within branches with no difficulties and no overhead. Easy to create a branch, easy to merge it. 
 
-### Git is excellent for collaboration 
+## Git is excellent for collaboration 
 With [Github](www.github.com) and other Git repositories on the cloud, it is easy to involve many stakeholders from everywhere. 
 
-### Git is used by most famous open source project
+## Git is used by most famous open source project
 You will find in [Github](www.github.com) most of the big open source projects. [React-native](https://github.com/facebook/react-native), [AngularJS](https://github.com/angular/angular), [redux](https://github.com/reactjs/redux)...
 
-## Using Git
+# Using Git
 
-### Help
+## Help
 
-`git --help` and git command --help is the right start
+`git --help` and `git command --help` is the right start
 
-### Creating or cloning a repository
+## Creating or cloning a repository
 You first need to decide if you want to clone an existing project Git repository (e.g from github) or you're starting a new project and create a new local repository that will be then pushed to github (or some other cloud Git repository).
 
-#### Create an empty Git repository: `git init`
+### Create an empty Git repository: `git init`
 
 The `git init` command creates a new git repository that is implemented via the hidden subdirectory `.git` that is the database of the git repository
 
 
-#### Cloning an existing Git repository: `git clone`
+### Cloning an existing Git repository: `git clone`
 
 For example, if you want to clone the Git web-countries:
 
@@ -42,10 +42,10 @@ If you want to clone the repository into a directory named “my-web-countries�
 
 `git clone https://github.com/sarahmarciano/web-countries.git my-web-countries`
 
-### Status of your local repository
+## Status of your local repository
 This is the most common operation, to understand what to do next: `git add` or `git commit` or eventually `git checkout -- <filename>`
 
-### Git staging 
+## Git staging 
 Use `git add`
 
 With Git files may have different status (check it using `git status`)
@@ -57,93 +57,67 @@ With Git files may have different status (check it using `git status`)
 
 The `git add` idea is nice since it enable you to commit part of your change. The regular flow will be to do `git status` and then `git add` selectively. 
 
+## Record changes to the repository
+Use `git commit` to commit all staged files. Unstaged (and untracked) files won't be commited. You can use (not recommended) `git commit -a` if you really hate this staging idea.
+Interesting flags -m to add a comment (mandatory), squash to compress multiple commmits in one, -n to dry run...
 
-* **git commit**- Record changes to the repository.
-For doing the git commit command your files must be staged, otherwise all the unstaged file won’t go into this commit.
+## Commit history
 
-`syntax: git commit [optional: -m]`
+Use `git log` that have plenty of smart flags to filter and display the history in a smart way
 
-`git commit` 
+## Remote repository and branches
 
-In this case the default commit message contains the latest output of the git status command.
-If you want to enter your own message use the -m flag, for example:
+* When cloning a repository, git will be default call the original repo 'origin'.
 
-`git commit -m "Thts is my first commit"`
+* Use `git remote` to list all remote. `git remote add` to add a remote. This is necessary when a git repository started locally. Simple configuration is to have one central remote (github) and multiple local development repositories on the developers laptop.
 
-Here the message will be: "This is mt first commit"
 
-* **git push**- Push commits made on your local branch to a remote repository.
+* Branch in your local repository will  "track" the "equivalent" branch in the remote repository serving as central repository. The remote branch is called the "upstream" branch and the local is the "tracker" branch.
 
-The git push command push your local changes to your online repository.
+** When the branch was created by another developer you can just do 
+`git checkout <branchname>`  so you will have 'branchname' both local and in the remote
 
-`syntax: git push [REMOTENAME] [BRANCHNAME]`
+`git branch --track <remote/branch>` if you want the local branch to track the remote branch
 
-For example:
+** Only when the current local branch had configured upstream, the push and pull will work with no parameters. 
 
-`git push origin master`
+* Use `git pull` and `git push` to update the upstream remote. Note that `git push` is a shortcut for `git fetch` and `git merge`.
 
-* **git branch**- List all the branches.
+** Note that all the tracking is recorded in a very important file called `.git/config` that can be shared among developer to ensure we have the same mapping.
 
-List all the branches of your local repository and and show you the branch that you are on.
+* List all the branches using `git branch`
+It will add a '*' to mention the current branch
 
-`syntax: git branch`
+* Switch branches or create new branches with `git checkout`
 
-For example:
+With the '-b' flag the command will create a new branch and switch to it.
 
-    git branch
-      master
-    * second
+* To merge a branch your hotfix branch 'hf434' into master you have first to switch to the master branch using `git checkout master` and then to merge the 'hf434' using `git merge hf434`. Then you will delete the branch by using `git branch -d hf434`.
 
-* **git checkout**- Switch branches or create new branches.
+* To detect branches that were merged and not deleted you do `git branch --merge` and all merged branch but the current could be deleted.
 
-The git checkout command switch branches, if you add the b flag the command will create a new branch and switch to the new branch.
+* To detect branches that were not merged and so may contain valuable work not integrated, use `git branch --no-merged`
 
-`syntax: git checkout [optional: -b] [branch-name]`
+* Learn more about remotes in [Working with remote](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes) chapter
+* Learn more about branches in the [Git branches](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell) section
+## Rebasing
 
-For example:
+It is useful when you've started a branch from another branch that has evolved and you want to REbase your branch on top of a new version of the ancestor branch:
 
-    git branch
-      master
-    * second
-    git checkout master
-    Switched to branch 'master'
-    Your branch is up-to-date with 'origin/master'.
+`git checkout mybranch`
+`git rebase master`
 
-Or to create a new branch:
+Another way `git pull --rebase` will pull but rather than merge into will rebase.
 
-    git checkout -b third
-    Switched to a new branch 'third'
-    git branch           
-      master
-      second
-    * third
+## Undo stuff
 
-* **git merge**-  Join two or more development histories together
+### reset
+### amend...
 
-The git merge command join a branch to the master branch.
+## Remote authentication
 
-Before you are running the git merge command you have to check out the branch you wish to merge into.
+### git URL vs. https URL
 
-`syntax: git merge [branch-name]`
-
-For example:
-
-    git:(master) ls
-       css  gulpfile.js  index.html  new  node_modules  package.json  README.md  styles.scss
-
-    git:(master) git merge second
-       Merge made by the 'recursive' strategy.
-       f | 1 +
-       1 file changed, 1 insertion(+)
-       create mode 100644 f
-    git:(master) ls
-    css  f	gulpfile.js  index.html  new  node_modules  package.json  README.md  styles.scss
-
-You can see there the file f that was added to the master branch.
-
-* **git pull --rebase** - Merging upstream changes into your local repository is a common task in Git-based collaboration workflows.
-
-`syntax: git pull` 
-
---rebase  - Reapply commits on top of another base tip.
-
+## Resources
+* [Reference manual](https://git-scm.com/docs) that is exactly like the --help output and that should be used to review the detail of a command 
+* [Pro Git book](https://git-scm.com/book/en/v2) that is an excellent book and should be the first resource to learn git. 
