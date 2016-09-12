@@ -20,7 +20,9 @@ You will find in [Github](www.github.com) most of the big open source projects. 
 
 ## Using Git
 
-### `git --help` and git command --help is the right start
+### Help
+
+`git --help` and git command --help is the right start
 
 ### Creating or cloning a repository
 You first need to decide if you want to clone an existing project Git repository (e.g from github) or you're starting a new project and create a new local repository that will be then pushed to github (or some other cloud Git repository).
@@ -41,9 +43,10 @@ If you want to clone the repository into a directory named â€œmy-web-countriesâ€
 `git clone https://github.com/sarahmarciano/web-countries.git my-web-countries`
 
 ### Status of your local repository
-This is the most common operation, to understand what to do next: 'git add' or 'git commit' or eventually 'git checkout -- <filename>'
+This is the most common operation, to understand what to do next: `git add` or `git commit` or eventually `git checkout -- <filename>`
 
-### Git staging using `git add`
+### Git staging 
+Use `git add`
 
 With Git files may have different status (check it using `git status`)
 
