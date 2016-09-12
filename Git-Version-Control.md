@@ -40,7 +40,8 @@
 
   `git clone https://github.com/sarahmarciano/web-countries.git my-web-countries`
 
-  #### Status of your local repository
+  ### Status of your local repository
+  This is the most common operation, to understand what to do next: 'git add' or 'git commit' or eventually 'git checkout -- <filename>'
 
   #### Git staging using `git add`
 
