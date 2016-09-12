@@ -1,9 +1,21 @@
-#What is GIT?
+## What is GIT?
 
-[Git](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository) is a version control system that is used for software development and other version control tasks.
-In Git, clients don’t just check out the latest snapshot of the files: they fully mirror the repository. Thus if any server dies, and these systems were collaborating via it, any of the client repositories can be copied back up to the server to restore it. Every clone is really a full backup of all the data.
+[Git](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository) is a version control system, likely the most popular one these days, used by many open source projects. Git is great for for many reasons, here are the main ones
 
-### Daily operations
+### Git is safe
+In Git, clients don’t just check out the latest snapshot of the files but they fully mirror the repository. Thus if any server dies, and these systems were collaborating via it, any of the client repositories can be copied back up to the server to restore it. Every clone is really a full backup of all the data. Also, within the  `.git/object/pack` Git is saving all the data, so just do not delete the  `.git directory`  when you do not see your data.
+
+### Git is great for parallel programming
+Git branches are very efficient and enable us to develop within branches with no difficulties and no overhead. Easy to create a branch, easy to merge it. 
+
+### Git is easy for collaboration 
+With [Github](www.github.com) and other Git repositories on the cloud, it is easy to involve many stakeholders from everywhere. 
+
+### Git is used by most famous open source project
+You will find in [Github](www.github.com) most of the big open source projects. [React-native](https://github.com/facebook/react-native), [AngularJS](https://github.com/angular/angular), [redux](https://github.com/reactjs/redux) ...
+
+
+### Most common operations
 
 * **git init**- Create an empty Git repository.
 
