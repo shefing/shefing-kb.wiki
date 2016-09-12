@@ -1,182 +1,169 @@
-# What is GIT?
+  # What is GIT?
 
-[Git](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository) is a version control system, likely the most popular one these days, used by many open source projects. The most interesting aspect of Git is its 
-Git is great for for many reasons, here are the main ones:
+  [Git](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository) is a version control system, likely the most popular one these days, used by many open source projects. The most interesting aspect of Git is its 
+  Git is great for for many reasons, here are the main ones:
 
-Make sure you have the [Oh-myzshell git plugin](https://github.com/robbyrussell/oh-my-zsh) installed and that you have of course git installed as well.
+  Make sure you have the [Oh-myzshell git plugin](https://github.com/robbyrussell/oh-my-zsh) installed and that you have of course git installed as well.
 
-# Why GIT?
-### Git is safe
-In Git, clients don’t just check out the latest snapshot of the files but they fully mirror the repository. Thus if any server dies, and these systems were collaborating via it, any of the client repositories can be copied back up to the server to restore it. Every clone is really a full backup of all the data. Also, within the  `.git/object/pack` Git is saving all the data, so just do not delete the  `.git directory`  when you do not see your data.
+  # Why GIT?
+  ### Git is safe
+  In Git, clients don’t just check out the latest snapshot of the files but they fully mirror the repository. Thus if any server dies, and these systems were collaborating via it, any of the client repositories can be copied back up to the server to restore it. Every clone is really a full backup of all the data. Also, within the  `.git/object/pack` Git is saving all the data, so just do not delete the  `.git directory`  when you do not see your data.
 
-### Git is great for parallel programming
-Git branches are very efficient and enable us to develop within branches with no difficulties and no overhead. Easy to create a branch, easy to merge it. 
+  ### Git is great for parallel programming
+  Git branches are very efficient and enable us to develop within branches with no difficulties and no overhead. Easy to create a branch, easy to merge it. 
 
-### Git is excellent for collaboration 
-With [Github](www.github.com) and other Git repositories on the cloud, it is easy to involve many stakeholders from everywhere. 
+  ### Git is excellent for collaboration 
+  With [Github](www.github.com) and other Git repositories on the cloud, it is easy to involve many stakeholders from everywhere. 
 
-### Git is used by most famous open source project
-You will find in [Github](www.github.com) most of the big open source projects. [React-native](https://github.com/facebook/react-native), [AngularJS](https://github.com/angular/angular), [redux](https://github.com/reactjs/redux)...
+  ### Git is used by most famous open source project
+  You will find in [Github](www.github.com) most of the big open source projects. [React-native](https://github.com/facebook/react-native), [AngularJS](https://github.com/angular/angular), [redux](https://github.com/reactjs/redux)...
 
-## Using Git
+  ## Using Git
 
-### Creating or cloning a repository
-You first need to decide if you want to clone an existing project Git repository (e.g from github) or you're starting a new project and create a new local repository that will be then pushed to github (or some other cloud Git repository).
+  ### `git --help` and git command --help is the right start
 
-#### Create an empty Git repository: `git init`
+  ### Creating or cloning a repository
+  You first need to decide if you want to clone an existing project Git repository (e.g from github) or you're starting a new project and create a new local repository that will be then pushed to github (or some other cloud Git repository).
 
-The `git init` command creates a new git repository that is implemented via the hidden subdirectory `.git` that is the database of the git repository
+  #### Create an empty Git repository: `git init`
 
-If you want to start version-controlling existing files, you should probably begin tracking those files and do an initial commit. You can accomplish that with a few git add commands that specify the files you want to track, followed by a git commit:
+  The `git init` command creates a new git repository that is implemented via the hidden subdirectory `.git` that is the database of the git repository
 
-    cat > README.md 
-    This will be the README file for my new project, using the markdown syntax ^D
-    git add README.md
-    git commit -m "README file"   
-     [master (root-commit) de22d87] README file
-     1 file changed, 1 insertion(+)
-     create mode 100644 new1
 
-#### Cloning an existing Git repository: `git clone`
+  #### Cloning an existing Git repository: `git clone`
 
-For example, if you want to clone the Git web-countries:
+  For example, if you want to clone the Git web-countries:
 
-`git clone https://github.com/sarahmarciano/web-countries.git`
+  `git clone https://github.com/sarahmarciano/web-countries.git`
 
-If you want to clone the repository into a directory named “my-web-countries”:
+  If you want to clone the repository into a directory named “my-web-countries”:
 
-`git clone https://github.com/sarahmarciano/web-countries.git my-web-countries`
+  `git clone https://github.com/sarahmarciano/web-countries.git my-web-countries`
 
-* **git status**- Show the working tree status.
+  #### Status of your local repository
 
-The main tool you use to determine which files are in which state is the git status command.
+  #### Git staging using `git add`
 
+  With Git files may have different status (check it using `git status`)
 
-`syntax: git status`
+  * Untracked files: files that were never committed to this repository 
+  * Unstaged files: files that are tracked (committed in the past), but were change and not yet added to the stage, so won't be part of the next commit. 
+  * Staged files: files that are tracked and were added via `git add` into the repository. They will be in the next commit (unless you `stash` them). 
+  * Committed files that are not modified, may be you need to push them to the upstream remote(s). 
 
-For example:
+  The `git add` idea is nice since it enable you to commit part of your change. The regular flow will be to do `git status` and then `git add` selectively. 
 
-     git status
-     On branch second
-     Untracked files:
-     (use "git add <file>..." to include in what will be committed)
+  * **git status**- Show the working tree status.
 
-	    css/
-	    gulpfile.js
-	    index.html
-	    node_modules/
-	    package.json
-	    styles.scss
+  Interesting flags: `git add --all` (-a), `git add --dry-run` (-n), `git add --interactive` (-i)
 
-    nothing added to commit but untracked files present (use "git add" to track)
+  * **git add**- Transform a file to be staged.
 
-* **git add**- Transform a file to be staged.
+  The git add command save the changes of the modified files but still don't add it to the local repository. 
 
-The git add command save the changes of the modified files but still don't add it to the local repository. 
+  `syntax: git add [file-name]`
 
-`syntax: git add [file-name]`
+  For example:
 
-For example:
+      cat > README.md
+      git add README
 
-    cat > README.md
-    git add README
+  if you want to update all the modified files you can write `git add *`
 
-if you want to update all the modified files you can write `git add *`
+  For example:
 
-For example:
+      cat > REmaster`
+      cat > new-file.md
+      git add *
 
-    cat > REmaster`
-    cat > new-file.md
-    git add *
+  and it's transforms the both files to be staged.
 
-and it's transforms the both files to be staged.
+  * **git commit**- Record changes to the repository.
+  For doing the git commit command your files must be staged, otherwise all the unstaged file won’t go into this commit.
 
-* **git commit**- Record changes to the repository.
-For doing the git commit command your files must be staged, otherwise all the unstaged file won’t go into this commit.
+  `syntax: git commit [optional: -m]`
 
-`syntax: git commit [optional: -m]`
+  `git commit` 
 
-`git commit` 
+  In this case the default commit message contains the latest output of the git status command.
+  If you want to enter your own message use the -m flag, for example:
 
-In this case the default commit message contains the latest output of the git status command.
-If you want to enter your own message use the -m flag, for example:
+  `git commit -m "Thts is my first commit"`
 
-`git commit -m "Thts is my first commit"`
+  Here the message will be: "This is mt first commit"
 
-Here the message will be: "This is mt first commit"
+  * **git push**- Push commits made on your local branch to a remote repository.
 
-* **git push**- Push commits made on your local branch to a remote repository.
+  The git push command push your local changes to your online repository.
 
-The git push command push your local changes to your online repository.
+  `syntax: git push [REMOTENAME] [BRANCHNAME]`
 
-`syntax: git push [REMOTENAME] [BRANCHNAME]`
+  For example:
 
-For example:
+  `git push origin master`
 
-`git push origin master`
+  * **git branch**- List all the branches.
 
-* **git branch**- List all the branches.
+  List all the branches of your local repository and and show you the branch that you are on.
 
-List all the branches of your local repository and and show you the branch that you are on.
+  `syntax: git branch`
 
-`syntax: git branch`
+  For example:
 
-For example:
+      git branch
+        master
+      * second
 
-    git branch
-      master
-    * second
+  * **git checkout**- Switch branches or create new branches.
 
-* **git checkout**- Switch branches or create new branches.
+  The git checkout command switch branches, if you add the b flag the command will create a new branch and switch to the new branch.
 
-The git checkout command switch branches, if you add the b flag the command will create a new branch and switch to the new branch.
+  `syntax: git checkout [optional: -b] [branch-name]`
 
-`syntax: git checkout [optional: -b] [branch-name]`
+  For example:
 
-For example:
+      git branch
+        master
+      * second
+      git checkout master
+      Switched to branch 'master'
+      Your branch is up-to-date with 'origin/master'.
 
-    git branch
-      master
-    * second
-    git checkout master
-    Switched to branch 'master'
-    Your branch is up-to-date with 'origin/master'.
+  Or to create a new branch:
 
-Or to create a new branch:
+      git checkout -b third
+      Switched to a new branch 'third'
+      git branch           
+        master
+        second
+      * third
 
-    git checkout -b third
-    Switched to a new branch 'third'
-    git branch           
-      master
-      second
-    * third
+  * **git merge**-  Join two or more development histories together
 
-* **git merge**-  Join two or more development histories together
+  The git merge command join a branch to the master branch.
 
-The git merge command join a branch to the master branch.
+  Before you are running the git merge command you have to check out the branch you wish to merge into.
 
-Before you are running the git merge command you have to check out the branch you wish to merge into.
+  `syntax: git merge [branch-name]`
 
-`syntax: git merge [branch-name]`
+  For example:
 
-For example:
+      git:(master) ls
+         css  gulpfile.js  index.html  new  node_modules  package.json  README.md  styles.scss
 
-    git:(master) ls
-       css  gulpfile.js  index.html  new  node_modules  package.json  README.md  styles.scss
+      git:(master) git merge second
+         Merge made by the 'recursive' strategy.
+         f | 1 +
+         1 file changed, 1 insertion(+)
+         create mode 100644 f
+      git:(master) ls
+      css  f	gulpfile.js  index.html  new  node_modules  package.json  README.md  styles.scss
 
-    git:(master) git merge second
-       Merge made by the 'recursive' strategy.
-       f | 1 +
-       1 file changed, 1 insertion(+)
-       create mode 100644 f
-    git:(master) ls
-    css  f	gulpfile.js  index.html  new  node_modules  package.json  README.md  styles.scss
+  You can see there the file f that was added to the master branch.
 
-You can see there the file f that was added to the master branch.
+  * **git pull --rebase** - Merging upstream changes into your local repository is a common task in Git-based collaboration workflows.
 
-* **git pull --rebase** - Merging upstream changes into your local repository is a common task in Git-based collaboration workflows.
+  `syntax: git pull` 
 
-`syntax: git pull` 
-
---rebase  - Reapply commits on top of another base tip.
+  --rebase  - Reapply commits on top of another base tip.
 
