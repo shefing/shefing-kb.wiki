@@ -1,6 +1,11 @@
 # What is GIT?
 
+<<<<<<< HEAD
 [Git](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository) is a version control system, likely the most popular one these days, used by many open source projects. The most interesting aspect of Git is its distributed nature, Git will bring the full repository on each local development machine, in addition to the "central" repository (for us in [Github](www.github.com)).
+=======
+[Git](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository) is a version control system, likely the most popular one these days, used by many open source projects. The most interesting aspect of Git is its 
+Git is great for many reasons, here are the main ones:
+>>>>>>> 0c58b1b8f71715ab3f4bc85b47303846bf3c934a
 
 To install git read our [[Setting up Linux#initial-setups]] for more information, or for more detailed information read the [Installing Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) chapter. Make sure also you have the [Oh-myzshell git plugin](https://github.com/robbyrussell/oh-my-zsh) installed, it is usefull since its add to the shell prompt the current branch and the current status.
 
@@ -101,7 +106,7 @@ With the '-b' flag the command will create a new branch and switch to it.
 * Learn more about branches in the [Git branches](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell) section
 ## Rebasing
 
-It is useful when you've started a branch from another branch that has evolved and you want to REbase your branch on top of a new version of the ancestor branch:
+It is useful when you've started a branch from another branch that has evolved and you want to Rebase your branch on top of a new version of the ancestor branch:
 
 `git checkout mybranch`
 `git rebase master`
