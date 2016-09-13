@@ -56,6 +56,9 @@ With Git files may have different status (check it using `git status`)
 
 The `git add` idea is nice since it enable you to commit part of your change. The regular flow will be to do `git status` and then `git add` selectively. 
 
+![git workflow](https://git-scm.com/book/en/v2/book/07-git-tools/images/reset-workflow.png)
+
+
 ## Record changes to the repository
 Use `git commit` to commit all staged files. Unstaged (and untracked) files won't be commited. You can use (not recommended) `git commit -a` if you really hate this staging idea.
 Interesting flags -m to add a comment (mandatory), squash to compress multiple commmits in one, -n to dry run...
