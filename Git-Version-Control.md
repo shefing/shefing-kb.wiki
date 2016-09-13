@@ -62,7 +62,7 @@ Interesting flags -m to add a comment (mandatory), squash to compress multiple c
 
 ## Commit history
 
-Use `git log` that have plenty of smart flags to filter and display the history in a smart way
+Use `git log` that have plenty of smart flags to filter and display the history in a smart way. Read [Viewing commit history](https://git-scm.com/book/en/v2/Git-Basics-Viewing-the-Commit-History) for details.
 
 ## Remote repository and branches
 
