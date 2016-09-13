@@ -130,7 +130,7 @@ More about reset command in this excellent explanation [Reset demystified](https
 HEAD == HEAD~0 is the current commit so basically `git reset --soft HEAD` doesn't do anything (with other mode like --mixed or --hard it does impact the stage and the working directory respectively). 
   * HEAD~ == HEAD~1 is one commit older
   * HEAD~n is n commit older
-  * See more about this in the [[Revision Selection]](https://git-scm.com/book/en/v2/Git-Tools-Revision-Selection) chapter.
+  * See more about this in the [Revision Selection](https://git-scm.com/book/en/v2/Git-Tools-Revision-Selection) chapter.
 * You can also use a commit ID and reset directly to it. 
 Note that running `git reset <commit>` on older commit will create issues for other local repo that will pull from the central repo and will require to use --force. 
 
