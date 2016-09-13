@@ -1,7 +1,7 @@
 # What is GIT?
 
 [Git](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository) is a version control system, likely the most popular one these days, used by many open source projects. The most interesting aspect of Git is its 
-Git is great for for many reasons, here are the main ones:
+Git is great for many reasons, here are the main ones:
 
 Make sure you have the [Oh-myzshell git plugin](https://github.com/robbyrussell/oh-my-zsh) installed and that you have of course git installed as well.
 
