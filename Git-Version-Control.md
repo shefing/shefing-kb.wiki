@@ -49,10 +49,10 @@ Use `git add`
 
 With Git files may have different status (check it using `git status`)
 
-* Untracked files: files that were never committed to this repository 
-* Unstaged files: files that are tracked (committed in the past), but were change and not yet added to the stage, so won't be part of the next commit. 
-* Staged files: files that are tracked and were added via `git add` into the repository. They will be in the next commit (unless you `stash` them). 
-* Committed files that are not modified, may be you need to push them to the upstream remote(s). 
+* Untracked files: files that were never committed to this repository. 
+* Unstaged files: files that are tracked (committed in the past), but were change and not yet added to the stage, so won't be part of the next commit and they are currently only changed in your working directory. 
+* Staged files: files that are tracked and were added via `git add` into the repository. They will be in the next commit (unless you `stash` them). Git maintain an "Index" for the staged files. 
+* Committed files that are not modified, may be you need to push them to the upstream remote(s). Git maintain the commited files in its database inside the pack files and the last commit in the current branch is pointed by 'HEAD'
 
 The `git add` idea is nice since it enable you to commit part of your change. The regular flow will be to do `git status` and then `git add` selectively. 
 
@@ -98,7 +98,9 @@ With the '-b' flag the command will create a new branch and switch to it.
 * To detect branches that were not merged and so may contain valuable work not integrated, use `git branch --no-merged`
 
 * Learn more about remotes in [Working with remote](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes) chapter
-* Learn more about branches in the [Git branches](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell) section
+* Learn more about branches in the [Git branches](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell).
+
+
 ## Rebasing
 
 It is useful when you've started a branch from another branch that has evolved and you want to Rebase your branch on top of a new version of the ancestor branch:
@@ -106,10 +108,11 @@ It is useful when you've started a branch from another branch that has evolved a
 `git checkout mybranch`
 `git rebase master`
 
-Another way `git pull --rebase` will pull but rather than merge into will rebase.
+Another way `git pull --rebase` will pull but rather than merge into will rebase. Read the [Rebasing section](https://git-scm.com/book/en/v2/Git-Branching-Rebasing)
 
 ## Undo stuff
 
+* Unstage a file that was added via `git add` using `git reset HEAD <filename>` that will simply reset the file to the current  
 ### reset
 ### amend...
 
