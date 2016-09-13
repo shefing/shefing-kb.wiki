@@ -102,7 +102,7 @@ With the '-b' flag the command will create a new branch and switch to it.
 * Learn more about branches in the [Git branches](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell) section
 ## Rebasing
 
-It is useful when you've started a branch from another branch that has evolved and you want to REbase your branch on top of a new version of the ancestor branch:
+It is useful when you've started a branch from another branch that has evolved and you want to Rebase your branch on top of a new version of the ancestor branch:
 
 `git checkout mybranch`
 `git rebase master`
