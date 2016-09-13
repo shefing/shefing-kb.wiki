@@ -115,7 +115,30 @@ Another way `git pull --rebase` will pull but rather than merge into will rebase
 
 ## Undo stuff
 
-* Unstage a file that was added via `git add` using `git reset HEAD <filename>` that will simply reset the file to the current  
+* Unstage a file but still keep it as is (modified) in your current directory using `git add` using `git reset HEAD <filename>` that is reseting the HEAD to HEAD (nop) and reseting the Index (that implement the Git stage) to HEAD and that exactly what we want. The working directory is not modified so if we made a change, we still have an opportunity to commit it by doing later on `git add` and `git commit`. Without a path, just `git reset HEAD` will simply unstage all what has been staged. 
+
+More about reset command in this excellent explanation [Reset demystified](https://git-scm.com/book/en/v2/Git-Tools-Reset-Demystified). 
+
+* Unstage and undo modifications to return to the last commit status will be done using the hard flag: 'git reset --hard HEAD' (with a path for partial unstage/undo).
+
+
+* Modifying the last commit is also easy and can be done using `git commit -amend`. For example if you had forgot to stage some files you can `git add` them and then `git commit --amend` to recommit the change. Note that if you did not modified the index (=stage) and run `git commit --amend` it will just enable you to re-edit your commmit comment, very useful for fixing typos...
+
+* Return to an older commit is also possible. Once you've identified what is the last good commit in your branch you want to reset to, using `git log`, you can do `git revert <commit>` to create a new commit in the repository that will revert to the version in <commit>. This has no impact on the stage neither on the working tree. To also have your working tree impacted, invoke `git checkout` or `git reset --hard HEAD` after the revert.
+
+** Alternate way to revert that is MORE agressive is to reset the HEAD to a older commit using `git reset HEAD~4` for example to reset the HEAD 4 commits back. Notation is tricky
+*** HEAD == HEAD~0 is the current commit so basically `git reset --soft HEAD` doesn't do anything (with other mode like --mixed or --hard it does impact the stage and the working directory respectively). 
+*** HEAD~ == HEAD~1 is one commit older
+*** HEAD~n is n commit older
+You can also use a commit ID and reset directly to it. 
+Note that running `git reset <commit>` on older commit will create issues for other local repo that will pull from the central repo and will require to use --force. 
+
+
+
+
+
+
+
 ### reset
 ### amend...
 
