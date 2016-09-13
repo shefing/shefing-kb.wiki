@@ -135,17 +135,15 @@ HEAD == HEAD~0 is the current commit so basically `git reset --soft HEAD` doesn'
 Note that running `git reset <commit>` on older commit will create issues for other local repo that will pull from the central repo and will require to use --force. 
 
 
-
-
-
-
-
-### reset
-### amend...
-
 ## Remote authentication
 
-### git URL vs. https URL
+When accessing the git central repository on the server (github), we need to be authenticated. There are two way to mention remotes, using git URL or using https URL. When cloning from hithub, pay attention it offers the two different URLs git and https. 
+The advantage of git URLs (git@github.com:philjoseph/shefing-kb.wiki.git) is that it uses the key you can store in your user setting in github. Otherwise you will have to enter your password
+
+
+`git config --global user.name "Philippe Cohen"
+git config --global user.email philc@shefing.com
+`
 
 ## Resources
 * [Reference manual](https://git-scm.com/docs) that is exactly like the --help output and that should be used to review the detail of a command 
