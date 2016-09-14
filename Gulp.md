@@ -1,6 +1,21 @@
-##What is gulp
+## What is gulp
 
-Gulp is a toolkit that helps you automate painful or time-consuming tasks in your development workflow. For web development it can help you by doing CSS preprocessing, JS transpiling, minification, live reloading, and much more.
+Gulp is buildtool (aka called task runner) for JS projects, just as [make](https://www.gnu.org/software/make/) (that is the ancestor of all build automation utilities, [gradle](https://gradle.org/) (that replaced [maeven](http://maven.apache.org/http://maven.apache.org/) and [ant](http://ant.apache.org/), [rake](https://github.com/ruby/rake) (that is for Ruby), and many other (see [comparison](https://en.wikipedia.org/wiki/List_of_build_automation_software#Comparison_of_build_automation_software)).
+
+
+In simple english Gulp is a toolkit that helps you automate painful or time-consuming tasks in your development workflow. For web development it can help you by doing CSS preprocessing, JS transpiling, minification, live reloading, and much more.
+
+## npm vs bower vs browserify vs gulp vs grunt vs webpack
+
+There is a great stackoverflow [post](http://stackoverflow.com/questions/35062852/npm-vs-bower-vs-browserify-vs-gulp-vs-grunt-vs-webpack) that bring clarity among all this overwhelming set of JS tools:
+
+* [npm](https://www.npmjs.com) is the most popular and unavoidable JS packager and is actually the largest open source registry in the world!! It replaces [bower](https://bower.io/) and other tools
+
+* gulp is a task manager and replace [grunt](http://gruntjs.com/)
+
+* [webpack](http://webpack.github.io/docs/what-is-webpack.html) seems to be different and is used to package the application to make it easy to download. webpack takes modules with dependencies and generates static assets representing those modules. It seems replacing [browserify](http://browserify.org/).
+
+
 
 ## Getting start
 
