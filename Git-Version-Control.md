@@ -134,6 +134,7 @@ HEAD == HEAD~0 is the current commit so basically `git reset --soft HEAD` doesn'
 * You can also use a commit ID and reset directly to it. 
 Note that running `git reset <commit>` on older commit will create issues for other local repo that will pull from the central repo and will require to use --force. 
 
+* `git checkout -- <filename>` is another option to checkout to the working directory all files from the current branch and current HEAD. With no path it will apply to the whole working directory. Use carefully since you will lost definitely your working directory content.
 
 ## Remote authentication
 
