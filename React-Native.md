@@ -20,15 +20,16 @@ About react main features that are important to know in JavaScript
 React can either render: HTML tags and React component, HTML tag must begin with a lower-case vs.  React compenent that must begin with upper-case letter.
 
 ## Native modules 
-### Extend FB react Java base class `ReactContextBaseJavaModule`
-### Implement the following callbacks
-#### `getName` to return the JS class name that is unrelated to the Java class name
-#### `getConstants` (optional) will return constant values
-#### `@ReactMethod` annotation to mark a method exposed in JS. Note that all methods returns void since React Native bridge is asynchroneous. 
-#### Argument mapping is defined [here](https://facebook.github.io/react-native/docs/native-modules-android.html#argument-types)
-### Registration is done via subclassing `ReactPackage` and implementing 'createNativeModules'. Other registrations are possible 
-### In the `android/app/src/main/java/com/your-app-name/MainApplication.java` you must add your package in addition to React Main Package.
-### There is more to learn in the [React documentation: Native modules](https://facebook.github.io/react-native/docs/native-modules-android.html)
+* Extend FB react Java base class `ReactContextBaseJavaModule`
+*  Implement the following callbacks
+  * `getName` to return the JS class name that is unrelated to the Java class name
+  * `getConstants` (optional) will return constant values
+  * `@ReactMethod` annotation to mark a method exposed in JS. Note that all methods returns void since React Native bridge is asynchroneous. 
+  * Argument mapping is defined [here](https://facebook.github.io/react-native/docs/native-modules-android.html#argument-types)
+* Registration 
+Is done via subclassing `ReactPackage` and implementing 'createNativeModules'. Other registrations are possible 
+* In the `android/app/src/main/java/com/your-app-name/MainApplication.java` you must add your package in addition to React Main Package.
+* There is more to learn in the [React documentation: Native modules](https://facebook.github.io/react-native/docs/native-modules-android.html)
 
 ## Tools
 * [React Web Player](http://dabbott.github.io/react-native-web-player/) enables to write RN code on the browser and to see the result on a dummy device simulator.
