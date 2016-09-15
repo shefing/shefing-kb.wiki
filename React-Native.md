@@ -1,11 +1,11 @@
-# Key concepts
+## Key concepts
 About react main features that are important to know in JavaScript
 
 * [JSX](https://facebook.github.io/react/docs/jsx-in-depth.html) is a way to insert markup (html like) into JavaScript. The interesting idea in JSX is that rather than inserting script in html (like in most web framework PHP, ASP.NET,...) they do make the JS the main thing and the markup a outcome.
 * [React components](https://facebook.github.io/react/docs/component-api.html)  that are JS classes inheriting from React Component class to render the JSX/HTML
 * [AppRegistry] (https://facebook.github.io/react-native/docs/appregistry.html) is used to define the root class that is the top level component that launch the application. notice: The first arg in the function AppRegistry.registerComponent must be like the name of the package, (the name that you wrote in the command: react-native init <YourName>)
 
-# Additional concepts
+## Additional concepts
 
  * [Props](https://facebook.github.io/react-native/docs/props.html) are static parameters set at the component instanciation 
  * [State](https://facebook.github.io/react-native/docs/state.html) are dynamic paramters that are changed within the class via setState() function
@@ -16,29 +16,33 @@ About react main features that are important to know in JavaScript
  * [ListView](http://facebook.github.io/react-native/docs/using-a-listview.html) Came to be used large lists. the ListView only renders elements that are currently showing on the screen, not all the elements at once. This saves on place of data.
  * [Networking](https://facebook.github.io/react-native/docs/network.html) Based on Web [fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch) API, or alternately on XMLHttpRequest. Supports websocket and upcoming JS7 await/asynch.
 
-# Weird things to know
+## Weird things to know
 React can either render: HTML tags and React component, HTML tag must begin with a lower-case vs.  React compenent that must begin with upper-case letter.
 
+## Native modules 
+### Extend FB react Java base class `ReactContextBaseJavaModule`
+### Implement the following callbacks
+#### `getName` to return the JS class name that is unrelated to the Java class name
+#### `getConstants` (optional) will return constant values
+#### `@ReactMethod` annotation to mark a method exposed in JS. Note that all methods returns void since React Native bridge is asynchroneous. 
+#### Argument mapping is defined [here](https://facebook.github.io/react-native/docs/native-modules-android.html#argument-types)
+### Registration is done via subclassing `ReactPackage` and implementing 'createNativeModules'. Other registrations are possible 
+### In the `android/app/src/main/java/com/your-app-name/MainApplication.java` you must add your package in addition to React Main Package.
+### There is more to learn in the [React documentation: Native modules](https://facebook.github.io/react-native/docs/native-modules-android.html)
 
-# Javascript 6 Syntax and Libraries
-
-* [=> operator](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Functions/Arrow_functions) used to create anonymous function that is useful in defining callbacks to write compact code
-* [... Spread syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_operator) used to allows an expression to be expanded in places where multiple arguments (for function calls) or multiple elements (for array literals) or multiple variables  (for destructuring assignment) are expected
-* The JS function map is a JS powerful standard function used to manipulate arrays through anonymous function
-
-# Tools
+## Tools
 * [React Web Player](http://dabbott.github.io/react-native-web-player/) enables to write RN code on the browser and to see the result on a dummy device simulator.
 
-# Libraries
+## Libraries
 * [Lodash](https://lodash.com/) A modern JavaScript utility library delivering modularity, performance, & extras, with arrays,
 numbers, objects, strings, etc.
 
-# Auto display
+## Auto display
 
 If you run and build your app previous you need to find the apk and use the command adb install <ApkName>, otherwise you need to use the command react-native run-andorid to run and build your app
 
 
-#  Learning resources
+##  Learning resources
 * [React native Documentation](https://facebook.github.io/react-native/docs/getting-started.html)
 * [React native Overview] (https://www.youtube.com/watch?v=KWEhFWm0SL8) -good lecture about the basic of react native from Bonnie Eisenman.
 * [Thinking in React] (https://facebook.github.io/react/docs/thinking-in-react.html)
