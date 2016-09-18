@@ -12,7 +12,7 @@ We take knowledge very seriously and we want to summarize here all we've learn i
 ### [[Postman]]
 ###[[npm :  NodeJs Package Manager]]
 ## Development technologies
-### [[Javascript 6 and further]]
+### [[JS6_and_further]]
 ### [[React Native]] overview
 #### [[Debugging in react native]]
 ### Android (native) development
