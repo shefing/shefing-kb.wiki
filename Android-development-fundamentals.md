@@ -43,15 +43,15 @@ Static files such as icon, images, videos, audios used by the application
 First connect your device to the computer.
 Check your IP address's device:
 
-     adb shell ip -f inet addr show wlan0
+   `adb shell ip -f inet addr show wlan0`
 
 Run the tcpip by using:
 
-     adb tcpip 5555
+   `adb tcpip 5555`
 
 Run this command with the IP address that you got before:
 
-     adb connect device IP address(some likes: 192.168.2.106):5555
+   `adb connect device IP address(some likes: 192.168.2.106):5555`
 
 
 ## Learning Resources
