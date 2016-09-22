@@ -37,6 +37,23 @@ Static files such as icon, images, videos, audios used by the application
 ** Dependencies are very smart with ability to ShouldRunBefore/After and MustRunBefore/After, FinalizedBy
 * Daemon to avoid launching a JVM every build. Used by Studio and can be used also for command line.
 
+##Debugging via Wi-fi
+
+
+First connect your device to the computer.
+Check your IP address's device:
+
+   `adb shell ip -f inet addr show wlan0`
+
+Run the tcpip by using:
+
+   `adb tcpip 5555`
+
+Run this command with the IP address that you got before:
+
+   `adb connect device IP address(some likes: 192.168.2.106):5555`
+
+
 ## Learning Resources
 * [Application Fundamentals](https://developer.android.com/guide/components/fundamentals.html) 
 * [Udacity classrooms on graddle] (https://classroom.udacity.com/courses/ud867/lessons/3968239469/concepts/42983789820923) 
