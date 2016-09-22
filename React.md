@@ -1,5 +1,4 @@
 #React /*and basic addition*/
-[[images/promise.png]]
 ##Plugins
 
 ###[Webpack](http://webpack.github.io/docs/)
