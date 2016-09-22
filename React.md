@@ -1,5 +1,5 @@
 #React /*and basic addition*/
-
+[[images/promise.png]]
 ##Plugins
 
 ###[Webpack](http://webpack.github.io/docs/)
@@ -64,21 +64,22 @@ A value of the input that every time truck to the state.
 
 ### react-router
 
-The reactDOM is single-page-application.
-to route react use the library react-router.
-
 
 - Index-router
 - Navigate with params.
 - Link
+
+The primary way to allow users to navigate around your application. <Link> will render a fully accessible anchor tag with the proper href. Link get param to="/" that contain the href.
+
 - animation
-- heroku
+- [Heroku](https://www.heroku.com/)
 
 - bind(this).
 
 #redux
 
 - What it is?....
+[[images/react-redux.png]]
 - react-redux the connect.
 - reducers: *state *The manage of the state by using ActionCreator * The root source
 - container vs. component
