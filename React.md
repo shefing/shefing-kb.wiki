@@ -78,6 +78,7 @@ The primary way to allow users to navigate around your application. <Link> will 
 #redux
 
 - What it is?....
+
 [[images/react-redux.png]]
 - react-redux the connect.
 - reducers: *state *The manage of the state by using ActionCreator * The root source
