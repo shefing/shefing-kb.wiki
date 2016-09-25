@@ -97,8 +97,6 @@ The Components that we'll use:
 
 The primary way to allow users to navigate around your application. <Link> will render a fully accessible anchor tag with the proper href. Link get param to="/" that contain the href.
 
-- animation
-- [Heroku](https://www.heroku.com/)
 
 ##function.bind(this)
 
@@ -114,10 +112,12 @@ For example:
         }
    }
 
+- animation
+- [Heroku](https://www.heroku.com/)
+
 #redux
 
 ##What it is?....
-
 
 [[images/react-redux.png]]
 - react-redux the connect.
@@ -161,7 +161,42 @@ You must import the BindActionCreator function:
 And map the function mapDispatchToProp to the connecting after the function mapStateToProp (or null).
 
 
-- redux-form, add: valid, navigate back
+## redux-form
+
+The best way to manage your form state in Redux.
+form work with submit, we want to submit data to post to the source or etc...
+So we use redux-form library from npm.
+
+First you need to install the package from npm:
+
+    npm install --save redux-form
+
+in the reducer/index.js add:
+
+    import {reducer as fromReducer} from 'redux-form'
+
+in the rootReduce just add:
+
+    form: formReducer
+
+
+in the Component that you want to use the form:
+
+     import {reduxForm} from 'redux-form'
+
+and export the redux-form:
+
+    export default reduxForm({
+    form: 'someName',
+    fields:['  ','  ','  '],
+    validation -> optional if you have validation
+    },{mapStateToProp (or null)},{ActionCreatorName(opt)})(componentName)});
+
+###use form in the component:
+
+Now you can use <form> </form> and inside put input tag 
+
+- , add: valid, navigate back
 # middleWare
 
 One of the more interesting concepts in Redux is you can include custom middleware functions to the dispatch method of your store before they moved to reducer.
@@ -218,7 +253,32 @@ the request:
 
 You can try HTTP with [postman](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop) check the HTTP actions. 
 
-- redux-thunk
+
+sarahm [11:15 AM]  
+## Redux Thunk-
+Redux Thunk is a middleware that is used to handle async action creators.
+The purpose of redux thunk is to give us direct control over the dispatch method.
+Vanilla redux expects us to return an action which is a plain java script object ,Redux thunk on the other hand enables one other return type: A plain java script function. The first argument of this function will be the dispatch method.
+
+How Does It Works?
+
+When we return a function from an action creator - redux thunk which is a middleware, see that it is a function and not a plain action and immediatly invoke the function with the dispatch method, time passes and once the request resolves with the data, we then finally call the dispatch method with our action that we want to send off.
+
+[[images/Redux_Thunk]]
+
+For Example:
+
+   import axios from 'axios';
+   
+   export function fetchUsers(){
+   const request=axios.get(URL);
+
+   return (dispatch)=>{
+       request.then(({data})=>{
+        dispatch({type:'FETCH_PROFILES',payload:data})
+       });
+     };
+   }
 - reselect
 - youtube
 - Google map
