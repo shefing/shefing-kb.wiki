@@ -128,7 +128,24 @@ implement:
 - action creator, binding action creator.
 - redux-form, add: valid, navigate back
 - middleWare.
-- Promise
+# Redux promise middleware
+The purpose of this middleware is to handle asynchronous actions like fetching data from a remote server etc...
+
+### How to use it?
+
+To use the promise middleware you have to import it like this:
+
+`import ReduxPromise from 'redux-promise;`
+
+Then you need to apply this middleware when creating the store:
+
+`const createStoreWithMiddleware = applyMiddleware(promise)(createStore);`
+
+### How does it works?
+
+I think that this picture speaks more then words...
+
+[[images/promise.png]]
 - Working with API
 - Axios
 - Loading
