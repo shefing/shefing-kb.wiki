@@ -125,7 +125,16 @@ implement:
     mapDispatchToProps(dispatch){return bindActionCreator(ActionCreator),dispatch}
     export default connect(mapStateToProps,mapDispatchToProp)(containerName)
 
-- action creator, binding action creator.
+## action creator, binding action creator.
+
+Action creator is an function that all what they doing is to return an object that have two things:
+ - type: ACTION_NAME
+ - payload: some data....
+The function return an action that automatically sent to all the reducers. in the reducer we doe's switch on all the types of the action and return some piece of the state. so the state transmitted to react container and refresh the data with the new data. 
+
+  
+
+
 - redux-form, add: valid, navigate back
 - middleWare.
 # Redux promise middleware
