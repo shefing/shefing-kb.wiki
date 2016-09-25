@@ -264,7 +264,7 @@ How Does It Works?
 
 When we return a function from an action creator - redux thunk which is a middleware, see that it is a function and not a plain action and immediatly invoke the function with the dispatch method, time passes and once the request resolves with the data, we then finally call the dispatch method with our action that we want to send off.
 
-[[images/Redux_Thunk]]
+[[images/Redux_Thunk.png]]
 
 For Example:
 
