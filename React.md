@@ -47,7 +47,7 @@ for example:
 ### So when should we use class based component and function based component?
 If you need to access to the component state you must use a class based component because that function based component doesn't have a state otherwise use the function based component it's preferable.
 
-####initial Components: ![](http://busypeoples.github.io/img/lifecycle_init.png)
+##initial Components: ![](http://busypeoples.github.io/img/lifecycle_init.png)
 
 componentWillMount is called before the render method is executed. It is important to note that setting the state in this phase will not trigger a re-rendering.
 
@@ -57,11 +57,11 @@ As soon as the render method has been executed the componentDidMount function is
 shouldComponentUpdate is always called before the render method and enables to define if a re-rendering is needed or can be skipped. Obviously this method is never called on initial rendering. A boolean value must be returned.
 
  
-#### controlled component
+## controlled component
 
 A value of the input that every time truck to the state.
 
-### React Router
+## React Router
 React apps are SPA that means that we doesn't really navigate to other pages, it's always the same page, but the component's changes.
 We have a problem with that: the URL doesn't match to the content, we want that the URL will always reflect the content of our page.
 To deal with that we will use the React Router - that keeps your UI in sync with the URL.
@@ -77,32 +77,42 @@ The Components that we'll use:
 * Link- for navigating between pages we will use the <Link> component and we will pass him the path via the to prop.
 * IndexRoute- when we want to define the first component to be rendered we will use <IndexRoute> instead of a <simple> Route component.
 
-
-       import React, { Component } from 'react'
-       import { Router, Route, Link, IndexRoute, browserHistory } from 'react-router'
-           class App extends Component {
-             render() {
-                return (
-                   <Router history={browserHistory}>
-                      <IndexRoute  component={Emails}/>
-                      <Route path='/' component={Home} />
-                      <Route path='/address' component={Address} />
-                  </Router>
-                      )
-              }
-          }
+* params- when we want to navigate with paramaters what's means that we can specify a single object in a list of persons, blogs etc.. we just have to declare in the path props: `path='/address:paramName'` and then we can access it as `this.props.params.paramName`.
 
 
-
-- Navigate with params.
-- Link
+    import React, { Component } from 'react'
+    import { Router, Route, Link, IndexRoute, browserHistory } from 'react-router'
+    class App extends Component {
+      render() {
+        return (
+          <Router history={browserHistory}>
+            <Route path='/' component={Home} />
+            <Route path='/address' component={Address} />
+            <Route path='/address:id' component={Address} />
+          </Router>
+        )
+      }
+    }
+## Link
 
 The primary way to allow users to navigate around your application. <Link> will render a fully accessible anchor tag with the proper href. Link get param to="/" that contain the href.
 
 - animation
 - [Heroku](https://www.heroku.com/)
 
-- bind(this).
+##function.bind(this)
+
+When you pass a callback function as an event handler and the callback references `this` - `this` will have an incorrect context.
+
+So, for handling this problem - whenever you pass off an event handler you must bind the context with the function `bind(this)` that will assure you that you are using the right context.
+For example:
+
+   lass PostsShow extends Component{
+        onDeleteClick(){ ... });
+        render(){
+            return(<button onClick={this.onDeleteClick.bind(this)}/>);
+        }
+   }
 
 #redux
 
@@ -112,7 +122,8 @@ The primary way to allow users to navigate around your application. <Link> will 
 [[images/react-redux.png]]
 - react-redux the connect.
 - reducers: *state *The manage of the state by using ActionCreator * The root source
-- container vs. component
+
+## container vs. component
 container is a new type of component in redux,
 
 The container is connect to redux by using 'react-redux'
@@ -132,12 +143,36 @@ Action creator is an function that all what they doing is to return an object th
  - payload: some data....
 The function return an action that automatically sent to all the reducers. in the reducer we doe's switch on all the types of the action and return some piece of the state. so the state transmitted to react container and refresh the data with the new data. 
 
-  
+  [[images/ActionCreator.png]]
+###Bind action creator
+
+To use the function in container (Component) you need to bind its.
+
+Binding by using the unction:
+
+    mapDispatchToProp(dispatch){
+      return BindActionCreator({ActionNameProp:ActionNameInTheReducer},dispatch);
+    } 
+
+You must import the BindActionCreator function:
+
+    import {BindActionCreator} from 'redux'
+
+And map the function mapDispatchToProp to the connecting after the function mapStateToProp (or null).
 
 
 - redux-form, add: valid, navigate back
-- middleWare.
-# Redux promise middleware
+# middleWare
+
+One of the more interesting concepts in Redux is you can include custom middleware functions to the dispatch method of your store before they moved to reducer.
+
+You can manipulation the actions, path them, stop and etc...
+
+It's looks some like: 
+
+[[images/middleWare.png]]
+
+## Redux promise middleware
 The purpose of this middleware is to handle asynchronous actions like fetching data from a remote server etc...
 
 ### How to use it?
@@ -156,8 +191,33 @@ I think that this picture speaks more then words...
 
 [[images/promise.png]]
 - Working with API
-- Axios
-- Loading
+
+## Axios
+
+Promise based HTTP client for the browser and node.js
+this is the way to connect to server and get or post or else data with server.
+
+To use it:
+First import the library from npm
+
+    npm install axios
+
+In the project fix the url with API_KEY it's look some likes:
+
+    root_url=`http://.../../...?appid=${API_KEY}`
+
+the request:
+
+####get:
+
+    request=axios.get(root_url)
+
+####post:
+
+    request=axios.post(root_url,props)
+
+You can try HTTP with [postman](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop) check the HTTP actions. 
+
 - redux-thunk
 - reselect
 - youtube
