@@ -165,7 +165,9 @@ And map the function mapDispatchToProp to the connecting after the function mapS
 
 The best way to manage your form state in Redux.
 form work with submit, we want to submit data to post to the source or etc...
-So we use redux-form library from npm.
+The form get some fields to keep truck of them. and can validation them and send them as props.
+
+###How to use redux-form?
 
 First you need to install the package from npm:
 
@@ -194,9 +196,25 @@ and export the redux-form:
 
 ###use form in the component:
 
-Now you can use <form> </form> and inside put input tag 
+Now you can use <form> </form> and inside put input tag type text or else to handle the fields.
+and connect them to the field like this: 
+* In the render before the return:
 
-- , add: valid, navigate back
+    const {feilds:{...fieldsName},handleSubmit}=this.props;
+ 
+* In input tag just write {...fieldName} 
+* Create a submit button and on the form tag write:
+
+     onSubmit={handleSubmit(this.onSubmit.bind(this))}
+
+* Open OnSubmit function that send to the ActionCreator
+* In the actionCreator just do post with the new props- the fields from the form.
+
+###additional
+###valid, navigate back
+
+
+
 # middleWare
 
 One of the more interesting concepts in Redux is you can include custom middleware functions to the dispatch method of your store before they moved to reducer.
