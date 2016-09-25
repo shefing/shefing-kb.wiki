@@ -190,11 +190,33 @@ I think that this picture speaks more then words...
 
 [[images/promise.png]]
 - Working with API
+
 ## Axios
 
 Promise based HTTP client for the browser and node.js
+this is the way to connect to server and get or post or else data with server.
 
-- Loading
+To use it:
+First import the library from npm
+
+    npm install axios
+
+In the project fix the url with API_KEY it's look some likes:
+
+    root_url=`http://.../../...?appid=${API_KEY}`
+
+the request:
+
+####get:
+
+    request=axios.get(root_url)
+
+####post:
+
+    request=axios.post(root_url,props)
+
+You can try HTTP with [postman](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop) check the HTTP actions. 
+
 - redux-thunk
 - reselect
 - youtube
