@@ -47,7 +47,7 @@ for example:
 ### So when should we use class based component and function based component?
 If you need to access to the component state you must use a class based component because that function based component doesn't have a state otherwise use the function based component it's preferable.
 
-####initial Components: ![](http://busypeoples.github.io/img/lifecycle_init.png)
+##initial Components: ![](http://busypeoples.github.io/img/lifecycle_init.png)
 
 componentWillMount is called before the render method is executed. It is important to note that setting the state in this phase will not trigger a re-rendering.
 
@@ -57,11 +57,11 @@ As soon as the render method has been executed the componentDidMount function is
 shouldComponentUpdate is always called before the render method and enables to define if a re-rendering is needed or can be skipped. Obviously this method is never called on initial rendering. A boolean value must be returned.
 
  
-#### controlled component
+## controlled component
 
 A value of the input that every time truck to the state.
 
-### React Router
+## React Router
 React apps are SPA that means that we doesn't really navigate to other pages, it's always the same page, but the component's changes.
 We have a problem with that: the URL doesn't match to the content, we want that the URL will always reflect the content of our page.
 To deal with that we will use the React Router - that keeps your UI in sync with the URL.
@@ -93,7 +93,7 @@ The Components that we'll use:
         )
       }
     }
-# Link
+## Link
 
 The primary way to allow users to navigate around your application. <Link> will render a fully accessible anchor tag with the proper href. Link get param to="/" that contain the href.
 
@@ -122,7 +122,8 @@ For example:
 [[images/react-redux.png]]
 - react-redux the connect.
 - reducers: *state *The manage of the state by using ActionCreator * The root source
-# container vs. component
+
+## container vs. component
 container is a new type of component in redux,
 
 The container is connect to redux by using 'react-redux'
@@ -171,7 +172,7 @@ It's looks some like:
 
 [[images/middleWare.png]]
 
-# Redux promise middleware
+## Redux promise middleware
 The purpose of this middleware is to handle asynchronous actions like fetching data from a remote server etc...
 
 ### How to use it?
