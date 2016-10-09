@@ -69,15 +69,34 @@ Use `git log` that have plenty of smart flags to filter and display the history 
 
 ## Remote repository and branches
 
+* To create a branch and immediately switch to it:
+`git checkout -b <branchname>`
+that is equivalent to 
+`git branch <branchname>`
+`git checkout <branchname>`
+
+* To switch back and forth among existing branches in your repository
+`git checkout <brancha>`
+`git chechout <branchb>` ...
+
+* To push the branch to origin (github for us), you need to tell git what is the remote and the branch in the remote to push to:
+`git push origin <branchname>`
+
+Once you've pushed the first time this way, the `.git/config` file will store this information and further pushes can be done implicitly with just a`git push`.
+
+* Once you want to merge your branch to another (integration) branch, let's say `master` you just just switch to the integration branch and run merge:
+`git checkout master`
+`git merge <branchname>`
+
+* When working on a branch created by another developer you can just do 
+`git checkout <branchname>`  so you will have 'branchname' both local and in the remote
+
 * When cloning a repository, git will be default call the original repo 'origin'.
 
 * Use `git remote` to list all remote. `git remote add` to add a remote. This is necessary when a git repository started locally. Simple configuration is to have one central remote (github) and multiple local development repositories on the developers laptop.
 
-
 * Branch in your local repository will  "track" the "equivalent" branch in the remote repository serving as central repository. The remote branch is called the "upstream" branch and the local is the "tracker" branch.
 
-** When the branch was created by another developer you can just do 
-`git checkout <branchname>`  so you will have 'branchname' both local and in the remote
 
 `git branch --track <remote/branch>` if you want the local branch to track the remote branch
 
