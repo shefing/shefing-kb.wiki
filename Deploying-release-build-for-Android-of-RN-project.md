@@ -1,4 +1,28 @@
+## Create a private key 
+I've created it and it's stored in my disk drive. I will share the key but we shall not post it to the internet, neither store it in GIT.
+
+## Alignement
+
+Necessary to have all resources 4 bytes aligned to improve load time and memory consumption: 
+
+`$ANDROID_HOME/build-tools/25.0.1/zipalign  -v -p 4 ./android/app/build/outputs/apk/app-release-unsigned.apk  ./android/app/build/outputs/apk/chemed-release-aligned-unsigned.apk`
+
+To validate use the `-c` argument instead: 
+
+`ANDROID_HOME/build-tools/25.0.1/zipalign  -v -c -p 4 ./android/app/build/outputs/apk/chemed-release-aligned-unsigned.apk`
+
+## Signing
+
+You should verify if the APK is signed: 
+
+`ANDROID_HOME/build-tools/25.0.1/apksigner verify ./android/app/build/outputs/apk/chemed-release-aligned-unsigned.apk`
+
+And if not sign it:
+
+$ANDROID_HOME/build-tools/25.0.1/apksigner sign --ks ~/certificates/chemed/chemed.keystore --out ./android/app/build/outputs/apk/chemed-release.apk ./android/app/build/outputs/apk/chemed-release-aligned-unsigned.apk
+
+And for that purpose you have to answer to the security questions stored when creating the key. All the answers were stored on my drive...
 
 
-=== Sources ===
-* http://stackoverflow.com/questions/35935060/how-can-i-generate-an-apk-that-can-run-without-server-with-react-native
+## Resources
+* [Stack overflow question](http://stackoverflow.com/questions/35935060/how-can-i-generate-an-apk-that-can-run-without-server-with-react-native)
