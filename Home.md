@@ -15,6 +15,7 @@ We take knowledge very seriously and we want to summarize here all we've learn i
 ### [[JS6_and_further]]
 ### [[React Native]] overview
 #### [[Debugging in react native]]
+#### [[Deploying release build for Android of RN project]]
 ### Android (native) development
 #### [[Android development fundamentals]]
 #### [[Game development: interaction with game controller]]
