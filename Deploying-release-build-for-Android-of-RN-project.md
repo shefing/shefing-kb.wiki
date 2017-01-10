@@ -1,3 +1,8 @@
+## Creating a self content package with no dependency on the development machine
+
+`react-native bundle --platform android --dev false --entry-file index.android.js \\n  --bundle-output android/app/src/main/assets/index.android.bundle \\n  --assets-dest android/app/src/main/res`
+
+
 ## Create a private key 
 I've created it and it's stored in my disk drive. I will share the key but we shall not post it to the internet, neither store it in GIT.
 
