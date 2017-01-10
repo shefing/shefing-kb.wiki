@@ -31,5 +31,5 @@ And for that purpose you have to answer to the security questions stored when cr
 
 ## Resources
 * [Stack overflow question](http://stackoverflow.com/questions/35935060/how-can-i-generate-an-apk-that-can-run-without-server-with-react-native)
-* [Generating Signed APK] https://facebook.github.io/react-native/docs/signed-apk-android.html
+* [Generating Signed APK] (https://facebook.github.io/react-native/docs/signed-apk-android.html)
 * [React Native documentation] (http://facebook.github.io/react-native/docs/running-on-device.html#3-run-your-app) mention the --configuration that I did not make to work
