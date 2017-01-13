@@ -18,17 +18,17 @@ Necessary to have all resources 4 bytes aligned to improve load time and memory 
 
 To validate use the `-c` argument instead: 
 
-`ANDROID_HOME/build-tools/25.0.1/zipalign  -v -c -p 4 ./android/app/build/outputs/apk/chemed-release-aligned-unsigned.apk`
+`$ANDROID_HOME/build-tools/25.0.1/zipalign  -v -c -p 4 ./android/app/build/outputs/apk/chemed-release-aligned-unsigned.apk`
 
 ## Signing
 
 You should verify if the APK is signed: 
 
-`ANDROID_HOME/build-tools/25.0.1/apksigner verify ./android/app/build/outputs/apk/chemed-release-aligned-unsigned.apk`
+`$ANDROID_HOME/build-tools/25.0.1/apksigner verify ./android/app/build/outputs/apk/chemed-release-aligned-unsigned.apk`
 
 And if not sign it:
 
-$ANDROID_HOME/build-tools/25.0.1/apksigner sign --ks ~/certificates/chemed/chemed.keystore --out ./android/app/build/outputs/apk/chemed-release.apk ./android/app/build/outputs/apk/chemed-release-aligned-unsigned.apk
+`$ANDROID_HOME/build-tools/25.0.1/apksigner sign --ks ~/certificates/chemed/chemed.keystore --out ./android/app/build/outputs/apk/chemed-release.apk ./android/app/build/outputs/apk/chemed-release-aligned-unsigned.apk`
 
 And for that purpose you have to answer to the security questions stored when creating the key. All the answers were stored on my drive...
 
