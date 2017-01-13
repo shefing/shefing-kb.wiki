@@ -6,6 +6,10 @@
 ## Create a private key 
 I've created it and it's stored in my disk drive. I will share the key but we shall not post it to the internet, neither store it in GIT.
 
+## Build release
+
+`cd android && ./gradlew assembleRelease`
+
 ## Alignement
 
 Necessary to have all resources 4 bytes aligned to improve load time and memory consumption: 
