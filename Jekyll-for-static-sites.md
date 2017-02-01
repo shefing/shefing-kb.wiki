@@ -14,10 +14,10 @@ The drawbacks of these systems is that because they are full scale (PHP for the 
 * Using a text editor, git software an author can create and update content easily. 
 *Jekyll makes use of [YAML](http://yaml.org) in what they call [front matter](https://jekyllrb.com/docs/frontmatter/), that is basically a YAML headers that when present is interpreted by Jekyll
 
-	 ---
-	 layout: post
-	 title: Blogging Like a Hacker
-	 ---
+	   ---
+	   layout: post
+	   title: Blogging Like a Hacker
+	   ---
 
 will mean that the variable 'layout' is assigned the value 'post'.
 
