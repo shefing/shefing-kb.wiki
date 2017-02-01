@@ -10,9 +10,9 @@ The drawbacks of these systems is that because they are full scale (PHP for the 
 
 ## About Jekyll 
 
-*[Jekyll](https://jekyllrb.com/) is a compiler, that translates simple text written in [markdown](https://en.wikipedia.org/wiki/Markdown) or other simplified markup languages and will compile it to fully ready to deploy static site composed of html/css/Javascripts. 
+* [Jekyll](https://jekyllrb.com/) is a compiler, that translates simple text written in [markdown](https://en.wikipedia.org/wiki/Markdown) or other simplified markup languages and will compile it to fully ready to deploy static site composed of html/css/Javascripts. 
 * Using a text editor, git software an author can create and update content easily. 
-*Jekyll compiler will process all files having a [front matter](https://jekyllrb.com/docs/frontmatter/), that is basically a  [YAML](http://yaml.org) code defining metadata specific to the page, that is interpreted by the template engine (or by the Jekyll engine for [predifined variables](https://jekyllrb.com/docs/variables/)) to generate a final html. 
+* Jekyll compiler will process all files having a [front matter](https://jekyllrb.com/docs/frontmatter/), that is basically a  [YAML](http://yaml.org) code defining metadata specific to the page, that is interpreted by the template engine (or by the Jekyll engine for [predifined variables](https://jekyllrb.com/docs/variables/)) to generate a final html. 
 
 ```yaml
 	---
