@@ -12,7 +12,7 @@ The drawbacks of these systems is that because they are full scale (PHP for the 
 
 *[Jekyll](https://jekyllrb.com/) is a compiler, that translates simple text written in [markdown](https://en.wikipedia.org/wiki/Markdown) or other simplified markup languages and will compile it to fully ready to deploy static site composed of html/css/Javascripts. 
 * Using a text editor, git software an author can create and update content easily. 
-*Jekyll makes use of [YAML](http://yaml.org) in what they call [front matter](https://jekyllrb.com/docs/frontmatter/), that is basically a YAML headers that when present is interpreted by Jekyll
+*Jekyll compiler will process all files having a [front matter](https://jekyllrb.com/docs/frontmatter/), that is basically a  [YAML](http://yaml.org) code defining metadata specific to the page, that is interpreted by the template engine (or by the Jekyll engine for [predifined variables](https://jekyllrb.com/docs/variables/)) to generate a final html. 
 
 ```yaml
 	---
@@ -23,9 +23,18 @@ The drawbacks of these systems is that because they are full scale (PHP for the 
 
 will mean that the variable 'layout' is assigned the value 'post'.
 
-*Jekyll is using a template engine [Liquid templates](https://github.com/Shopify/liquid/wiki) that enable to create templates with dynamic capacities, that will be used either at compile time:
+*Jekyll template engine is [Liquid templates](https://github.com/Shopify/liquid/wiki) that is like Jekyll a ruby based engine.
 
   `{{ site.time | date_to_string }}` 
+
+* Jekyll has two predefined type of pages (called [collections](https://jekyllrb.com/docs/collections/)): [posts](https://jekyllrb.com/docs/posts/) and [pages](https://jekyllrb.com/docs/pages/), and its easy to create a new page type [collections](https://jekyllrb.com/docs/collections/)).
+
+* Jekyll can be easily expanded and here are some of the great thing to do:
+** Jekyll [new tags](https://jekyllrb.com/docs/plugins/#tags) can easily be created, see for example this valuable [html5 video tag](https://github.com/octopress/video-tag) or this [youtube one](https://gist.github.com/joelverhagen/1805814). In 50-100 lines of ruby code, it is easy to add any html control required.
+** Jekylls [new commands](https://jekyllrb.com/docs/plugins/#commands) are interesting as well to create a new command that can parse the page YAML's and update a database.
+** Jekylls [generators](https://jekyllrb.com/docs/plugins/#generators) can generate new contents from the parsed input, such as [sitemap](https://github.com/kinnetica/jekyll-plugins), [redirect generators](https://github.com/nquinlan/jekyll-pageless-redirects), [RSS feed generator](https://github.com/agelber/jekyll-rss), ..
+** Jekyll [hooks](https://jekyllrb.com/docs/plugins/#hooks) enable fine grained customization on the compilation process.
+
 
 ## Jekyll resources
 
