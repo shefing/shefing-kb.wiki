@@ -23,7 +23,7 @@ The drawbacks of these systems is that because they are full scale (PHP for the 
 
 will mean that the variable 'layout' is assigned the value 'post'.
 
-*Jekyll template engine is [Liquid templates](https://github.com/Shopify/liquid/wiki) that is like Jekyll a ruby based engine.
+* Jekyll template engine is [Liquid templates](https://github.com/Shopify/liquid/wiki) that is like Jekyll a ruby based engine.
 
   `{{ site.time | date_to_string }}` 
 
@@ -32,7 +32,7 @@ will mean that the variable 'layout' is assigned the value 'post'.
 * Jekyll [includes](https://jekyllrb.com/docs/includes/) is an easy alternative to custom tags since we can parametrize the include, so for example having the html5 video tag within an include, with `url`, `width` and `size` as include parameters.
 * Jekyll [templates](https://jekyllrb.com/docs/templates/) defines through a collection of [Jekylls specific liquid tags](https://jekyllrb.com/docs/templates/#tags) and the [standard liquid tags](http://www.rubydoc.info/gems/liquid) the way to define html templates.
 * Jekyll [themes](https://jekyllrb.com/docs/themes/) can be regular or Gem based and you can event [convert](https://jekyllrb.com/docs/themes/#converting-gem-based-themes-to-regular-themes) them.
-** Jekyll themese defines layouts (template pages), includes, assets and stylesheets that can be used and overiden by the site using them.
+ ** Jekyll themese defines layouts (template pages), includes, assets and stylesheets that can be used and overiden by the site using them.
 ** There are many sites featuring Jekyll themes:
 *** [Jekyll Themes](http://jekyllthemes.org/)
 *** [Another one](http://themes.jekyllrc.org/)
