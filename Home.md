@@ -8,9 +8,10 @@ We take knowledge very seriously and we want to summarize here all we've learn i
 ###[[Setting up authenticating Github]]
 ## Tools
 ### [[Git Version Control]]
-### [[Gulp]]
 ### [[Postman]]
-###[[npm :  NodeJs Package Manager]]
+### Javascript tools
+#### [[Gulp]]
+#### [[npm :  NodeJs Package Manager]]
 ## Development technologies
 ### [[JS6_and_further]]
 ### [[React Native]] overview
