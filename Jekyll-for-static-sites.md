@@ -29,7 +29,20 @@ will mean that the variable 'layout' is assigned the value 'post'.
 
 * Jekyll has two predefined type of pages (called [collections](https://jekyllrb.com/docs/collections/)): [posts](https://jekyllrb.com/docs/posts/) and [pages](https://jekyllrb.com/docs/pages/), and its easy to create a new page type [collections](https://jekyllrb.com/docs/collections/)).
 
-* Jekyll can be easily expanded and here are some of the great thing to do:
+* Jekyll [includes](https://jekyllrb.com/docs/includes/) is an easy alternative to custom tags since we can parametrize the include, so for example having the html5 video tag within an include, with `url`, `width` and `size` as include parameters.
+* Jekyll [templates](https://jekyllrb.com/docs/templates/) defines through a collection of [Jekylls specific liquid tags](https://jekyllrb.com/docs/templates/#tags) and the [standard liquid tags](http://www.rubydoc.info/gems/liquid) the way to define html templates.
+* Jekyll [themes](https://jekyllrb.com/docs/themes/) can be regular or Gem based and you can event [convert](https://jekyllrb.com/docs/themes/#converting-gem-based-themes-to-regular-themes) them.
+** Jekyll themese defines layouts (template pages), includes, assets and stylesheets that can be used and overiden by the site using them.
+** There are many sites featuring Jekyll themes:
+*** [Jekyll Themes](http://jekyllthemes.org/)
+*** [Another one](http://themes.jekyllrc.org/)
+*** [Jekyll Themes & Templates](https://jekyllthemes.io/)
+*** [Github themes](https://github.com/jekyll/jekyll/wiki/Themes)
+*** [Jekyll tips themes](http://jekyll.tips/templates/)
+*** [Theme forest jekyll themes](https://themeforest.net/category/static-site-generators/jekyll)
+*** [Dr Jekyll themes](https://drjekyllthemes.github.io/)
+*** [Quora answer about best Jekyll themes](https://www.quora.com/What-are-the-best-Jekyll-themes)
+* Jekyll can be easily extended and here are some of the great thing to do:
 ** Jekyll [new tags](https://jekyllrb.com/docs/plugins/#tags) can easily be created, see for example this valuable [html5 video tag](https://github.com/octopress/video-tag) or this [youtube one](https://gist.github.com/joelverhagen/1805814). In 50-100 lines of ruby code, it is easy to add any html control required.
 ** Jekylls [new commands](https://jekyllrb.com/docs/plugins/#commands) are interesting as well to create a new command that can parse the page YAML's and update a database.
 ** Jekylls [generators](https://jekyllrb.com/docs/plugins/#generators) can generate new contents from the parsed input, such as [sitemap](https://github.com/kinnetica/jekyll-plugins), [redirect generators](https://github.com/nquinlan/jekyll-pageless-redirects), [RSS feed generator](https://github.com/agelber/jekyll-rss), ..
