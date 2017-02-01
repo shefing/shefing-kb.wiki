@@ -35,6 +35,7 @@ The drawbacks of these systems is that because they are full scale (PHP for the 
 
 	** Jekyll themese defines layouts (template pages), includes, assets and stylesheets that can be used and overiden by the site using them.
 	** There are many sites featuring Jekyll themes:
+	
 		*** [Jekyll Themes](http://jekyllthemes.org/)
 		*** [Another one](http://themes.jekyllrc.org/)
 		*** [Jekyll Themes & Templates](https://jekyllthemes.io/)
@@ -43,7 +44,9 @@ The drawbacks of these systems is that because they are full scale (PHP for the 
 		*** [Theme forest jekyll themes](https://themeforest.net/category/static-site-generators/jekyll)
 		*** [Dr Jekyll themes](https://drjekyllthemes.github.io/)
 		*** [Quora answer about best Jekyll themes](https://www.quora.com/What-are-the-best-Jekyll-themes)
+
 * Jekyll can be easily extended and here are some of the great thing to do:
+
 	** Jekyll [new tags](https://jekyllrb.com/docs/plugins/#tags) can easily be created, see for example this valuable [html5 video tag](https://github.com/octopress/video-tag) or this [youtube one](https://gist.github.com/joelverhagen/1805814). In 50-100 lines of ruby code, it is easy to add any html control required.
 	** Jekylls [new commands](https://jekyllrb.com/docs/plugins/#commands) are interesting as well to create a new command that can parse the page YAML's and update a database.
 	** Jekylls [generators](https://jekyllrb.com/docs/plugins/#generators) can generate new contents from the parsed input, such as [sitemap](https://github.com/kinnetica/jekyll-plugins), [redirect generators](https://github.com/nquinlan/jekyll-pageless-redirects), [RSS feed generator](https://github.com/agelber/jekyll-rss), ..
