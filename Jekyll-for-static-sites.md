@@ -21,7 +21,7 @@ The drawbacks of these systems is that because they are full scale (PHP for the 
 	---
 ```
 
-will mean that the variable 'layout' is assigned the value 'post'.
+.will mean that the variable 'layout' is assigned the value 'post'.
 
 * Jekyll template engine is [Liquid templates](https://github.com/Shopify/liquid/wiki) that is like Jekyll a ruby based engine.
 
