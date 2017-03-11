@@ -143,7 +143,7 @@ Another way `git pull --rebase` will pull but rather than merge into will rebase
 * Once willing to push a new release, we merge `develop` to `master`. If there is a stabilization effort that we do not want to mix with next release development, we can create a `release` branch that will have to be ***double merged*** both to `develop` and `master`
 * All fixes in master shall be double merged when relevant to develop as well
 * if difficult bugs appear in production, bug fixes branch can be created and will also have to be double merged.
-* [Vincent Driessen post](http://nvie.com/posts/a-successful-git-branching-model/) x 
+* [Vincent Driessen post](http://nvie.com/posts/a-successful-git-branching-model/)
 * [Atlassian tutorial](https://www.atlassian.com/git/tutorials/comparing-workflows#gitflow-workflow)
 
 
