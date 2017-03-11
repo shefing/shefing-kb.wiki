@@ -136,6 +136,13 @@ It is useful when you've started a branch from another branch that has evolved a
 
 Another way `git pull --rebase` will pull but rather than merge into will rebase. Read the [Rebasing section](https://git-scm.com/book/en/v2/Git-Branching-Rebasing)
 
+## Git workflow to manage development and production 
+* Not just one integration branch but two: `develop` for integrating all development work, and `master` to integrate all work done in production
+* All development branches are fork from `develop` and merged back to `develop`
+* Once willing to push a new release, we merge `develop` to `master`. If there is a stabilization effort that we do not want to mix with next release development, we can create a `release` branch that will have to be ***double merged*** both to `develop` and `master`
+* All fixes in master shall be double merged when relevant to develop as well
+* if difficult bugs appear in production, bug fixes branch can be created and will also have to be double merged.
+
 ## Undo stuff
 
 * Unstage a file but still keep it as is (modified) in your current directory using `git add` using `git reset HEAD <filename>` that is reseting the HEAD to HEAD (nop) and reseting the Index (that implement the Git stage) to HEAD and that exactly what we want. The working directory is not modified so if we made a change, we still have an opportunity to commit it by doing later on `git add` and `git commit`. Without a path, just `git reset HEAD` will simply unstage all what has been staged. 
