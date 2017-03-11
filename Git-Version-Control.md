@@ -136,12 +136,17 @@ It is useful when you've started a branch from another branch that has evolved a
 
 Another way `git pull --rebase` will pull but rather than merge into will rebase. Read the [Rebasing section](https://git-scm.com/book/en/v2/Git-Branching-Rebasing)
 
-## Git workflow to manage development and production 
+## Gitflow workflow to manage development and production 
+![gitflow workflow by Vincent Driessen](http://nvie.com/files/Git-branching-model.pdf)
 * Not just one integration branch but two: `develop` for integrating all development work, and `master` to integrate all work done in production
 * All development branches are fork from `develop` and merged back to `develop`
 * Once willing to push a new release, we merge `develop` to `master`. If there is a stabilization effort that we do not want to mix with next release development, we can create a `release` branch that will have to be ***double merged*** both to `develop` and `master`
 * All fixes in master shall be double merged when relevant to develop as well
 * if difficult bugs appear in production, bug fixes branch can be created and will also have to be double merged.
+* Read more:
+** [Vincent Driessen post](http://nvie.com/posts/a-successful-git-branching-model/) x 
+** [Atlassian tutorial](https://www.atlassian.com/git/tutorials/comparing-workflows#gitflow-workflow)
+
 
 ## Undo stuff
 
