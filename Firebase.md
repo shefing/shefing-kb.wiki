@@ -14,7 +14,9 @@
        * [LinkedIn oauth](https://github.com/firebase/functions-samples/tree/master/linkedin-auth)
        * 
 
-## Firebase setup
+## Firebase CLI usage
 * `npm install -g firebase-tools` to install the CLI
 * `firebase login` to enter login information for the app. Note that firebase app are not like Heroku identified by their name but by an ID that includes the name and an index.
 * `firebase functions:config:set linkedin.client_id="AAAAAA" linkedin.client_secret="BBBB"` to configure env variable such as those required in the linkedin login
+* `firebase deploy` to deploy
+* `firebase open hosting:site` to open the web page
