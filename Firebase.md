@@ -23,4 +23,6 @@
 ## [Firebase database](https://firebase.google.com/docs/database/web/start)
 * It's a no-relational DB, presented as a JSON tree
 * All changes are seamlessly updated to all clients in milliseconds by setting listener `on` to events such as `value` event. For one shot read, use the `once` listener that is 
-* Enable transactional write 
+* Enable transactional write by ???
+* `push` create new pairs key/values with automatically generated keys. Useful to manage concurrent data creation.
+* It can enable to build a presence feature in a app - see https://firebase.google.com/docs/database/web/offline-capabilities
