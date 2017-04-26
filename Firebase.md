@@ -12,7 +12,6 @@
    * There plenty of examples in [Firebase function sample repository](https://github.com/firebase/functions-samples) including very valuable ones such as 
 
        * [LinkedIn oauth](https://github.com/firebase/functions-samples/tree/master/linkedin-auth)
-       * 
 
 ## Firebase CLI usage
 * `npm install -g firebase-tools` to install the CLI
@@ -20,3 +19,8 @@
 * `firebase functions:config:set linkedin.client_id="AAAAAA" linkedin.client_secret="BBBB"` to configure env variable such as those required in the linkedin login
 * `firebase deploy` to deploy
 * `firebase open hosting:site` to open the web page
+
+## [Firebase database](https://firebase.google.com/docs/database/web/start)
+* It's a no-relational DB, presented as a JSON tree
+* All changes are seamlessly updated to all clients in milliseconds by setting listener `on` to events such as `value` event. For one shot read, use the `once` listener that is 
+* Enable transactional write 
