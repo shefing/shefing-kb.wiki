@@ -40,8 +40,12 @@ and run the Ubuntu installer, before going to lunch...
 
 ## Heroku toolbelt
 
-    sudo apt-get install heroku # to install [Heroku toolbelt](https://toolbelt.heroku.com/)
-    heroku # Initialize Heroku, enter credentials
+    sudo add-apt-repository "deb https://cli-assets.heroku.com/branches/stable/apt ./"
+    sudo apt-get install software-properties-common # debian only
+    sudo add-apt-repository "deb https://cli-assets.heroku.com/branches/stable/apt ./"
+    curl -L https://cli-assets.heroku.com/apt/release.key | sudo apt-key add -
+    sudo apt-get update
+    sudo apt-get install heroku
 
 ## Ruby on rails
 Ruby people claim that we shall not use Linux package to install Ruby since it will end up into an old package but rather use [Ruby Version Manager - RVM](rvm.io).
