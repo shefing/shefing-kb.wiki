@@ -1,9 +1,9 @@
-Linux is a great OS for developer, as MacOS and any UNIX flavor. Just avoid developing on Windows, at least when we have choice, since it's more complicated, less creative, less open etc.. Use Windows to develop with .NET and alike...
+Linux is a great OS for developer, as MacOS and other UNIX flavors. So we have selected Linux or MacOS as dev platforms, and we just avoid developing on Windows, at least when we have choice, since it's more complicated, less creative, less open etc.
 
-## Linux OS setup
+# Linux OS setup
 
 ### Distro selection
-I've selected [Ubuntu](https://www.ubuntu.com/) that is one of the most popular Linux distro for desktops. I am open to changes if someone has a proposition. I've created from my mac a bootable usb disk that contains [Ubuntu 17](https://wiki.ubuntu.com/ZestyZapus/ReleaseNotes?_ga=1.75137489.254917386.1493299765). 
+I've selected [Ubuntu](https://www.ubuntu.com/) that is one of the most popular Linux distro for desktops. I am open to changes if someone has a proposition. I've created a bootable usb disk that contains [Ubuntu Desktop 18.04](https://www.ubuntu.com/download/desktop/thank-you?version=18.04.1&architecture=amd64) and created from Windows using [Rufus](https://rufus.akeo.ie/) a bootable usb disk that is available for everyone. 
 
 ### Installation
 
