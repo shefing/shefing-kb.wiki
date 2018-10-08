@@ -5,9 +5,14 @@ Linux is a great OS for developer, as MacOS and other UNIX flavors. So we have s
 ### Distro selection
 I've selected [Ubuntu](https://www.ubuntu.com/) that is one of the most popular Linux distro for desktops. I am open to changes if someone has a proposition. I've created a bootable usb disk that contains [Ubuntu Desktop 18.04](https://www.ubuntu.com/download/desktop/thank-you?version=18.04.1&architecture=amd64) and created from Windows using [Rufus](https://rufus.akeo.ie/) a bootable usb disk that is available for everyone. 
 
-### Installation
+### Preparation of the computer
+#### Boot mode
+Usually we are receiving a new computer with Windows installed on it, [Lenovo ideapad 330](https://www.lenovo.com/il/en/laptops/ideapad/300-series/Ideapad-330-15-Intel/p/88IP3000996) these days. It will come with a Windows boot [UEFI] (https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface). To not lose the Windows boot and to install Ubuntu with it it is essential to boot the USB disk in UEFI mode, so Ubuntu installer will detect it. If Ubuntu installer won't detect it, then we won't have a dual boot but rather a only windows / only linux machine. 
 
-## Deal with disk partitions
+- Boot the new computers (Windows only for now)
+- Select Restart with Shift key pressed and go via 'Advanced options' to `UEFI Firmware Settings'
+
+#### Disk partitions
 * Open the Disk management (right click on the start menu) 
 Shrink the Windows 10 partition to make space for Ubuntu
 If you have more then one unallocated partition:
