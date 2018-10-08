@@ -7,10 +7,11 @@ I've selected [Ubuntu](https://www.ubuntu.com/) that is one of the most popular 
 
 ### Preparation of the computer
 #### Boot mode
-Usually we are receiving a new computer with Windows installed on it, [Lenovo ideapad 330](https://www.lenovo.com/il/en/laptops/ideapad/300-series/Ideapad-330-15-Intel/p/88IP3000996) these days. It will come with a Windows boot [UEFI] (https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface). To not lose the Windows boot and to install Ubuntu with it it is essential to boot the USB disk in UEFI mode, so Ubuntu installer will detect it. If Ubuntu installer won't detect it, then we won't have a dual boot but rather a only windows / only linux machine. 
+Usually we are receiving a new computer with Windows installed on it, [Lenovo ideapad 330](https://www.lenovo.com/il/en/laptops/ideapad/300-series/Ideapad-330-15-Intel/p/88IP3000996) these days. It will come with a Windows boot [UEFI]![UEFI settings from Windows 10](https://files.slack.com/files-pri/T0VNSF68H-FD9ALCYLA/img_20181008_145556.jpg)(https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface). To not lose the Windows boot and to install Ubuntu with it it is essential to boot the USB disk in UEFI mode, so Ubuntu installer will detect it. If Ubuntu installer won't detect it, then we won't have a dual boot but rather a only windows / only linux machine. 
 
 - Boot the new computers (Windows only for now)
-- Select Restart with Shift key pressed and go via 'Advanced options' to `UEFI Firmware Settings'
+- Select Restart with Shift key pressed and go via 'Advanced options' to `UEFI Firmware Settings' (ot reboot while pushing F2 key for a long time) to enter the Firmware (aka Bios) screens.
+
 
 #### Disk partitions
 * Open the Disk management (right click on the start menu) 
