@@ -27,12 +27,19 @@ Once you've reboot from the USB, you shall go through the installer wizard
 - Enter `Shefing social trust` user, and a computer name like `saryk-ideapad330`. user shefing, password Shefing2017
 - Wait for a while...
 
+### Fix the mouse pad bug by upgrading the kernel
+This is most easily done using [UKUU](https://www.omgubuntu.co.uk/2017/02/ukuu-easy-way-to-install-mainline-kernel-ubuntu): 
+- Add UKUU as a repo to the system: `sudo add-apt-repository ppa:teejee2008/ppa`
+- Install UKUU:  `sudo apt-get install ukuu`
+- run it: sudo ukuu --install-latest
+You should be done in few minutes, if no error, reboot and remove usb mouse. 
+
 ## Initial setups
 
     sudo apt-get install git-core git # to install git 
     sudo apt-get update #to update the OS to the current.
     sudo apt-get install zsh # To install ZSH
-    chsh -s /bin/zsh # To change default zsh
+    chsh -s /bin/zsh # To change default zsh - it requires a reboot!!
     wget --no-check-certificate http://install.ohmyz.sh -O - | sh # to install Oh my Zshell
     # Download Chrome from apt-get following https://www.howopensource.com/2011/10/install-google-chrome-in-ubuntu-11-10-11-04-10-10-10-04/
     wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo apt-key add - # add Google key to the repo
