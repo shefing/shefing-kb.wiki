@@ -5,35 +5,27 @@ Linux is a great OS for developer, as MacOS and other UNIX flavors. So we have s
 ### Distro selection
 I've selected [Ubuntu](https://www.ubuntu.com/) that is one of the most popular Linux distro for desktops. I am open to changes if someone has a proposition. I've created a bootable usb disk that contains [Ubuntu Desktop 18.04](https://www.ubuntu.com/download/desktop/thank-you?version=18.04.1&architecture=amd64) and created from Windows using [Rufus](https://rufus.akeo.ie/) a bootable usb disk that is available for everyone. 
 
-### Preparation of the computer
-#### Boot mode
+### Preparation of the computer: Boot mode
 Usually we are receiving a new computer with Windows installed on it, [Lenovo ideapad 330](https://www.lenovo.com/il/en/laptops/ideapad/300-series/Ideapad-330-15-Intel/p/88IP3000996) these days. It will come with a Windows boot [UEFI]![UEFI settings from Windows 10](https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface). To not lose the Windows boot and to install Ubuntu with it it is essential to boot the USB disk in UEFI mode, so Ubuntu installer will detect it. If Ubuntu installer won't detect it, then we won't have a dual boot but rather a only windows or only linux machine. 
 ![UEFI windows 10 settings](https://slack-files.com/T0VNSF68H-FD9ALCYLA-a61a2a631c)
 - Boot the new computers (Windows only for now)
 - Select Restart with Shift key pressed and go via `Troubleshotting` | 'Advanced options' to `UEFI Firmware Settings' (ot reboot while pushing F2 key for a long time) to enter the Firmware (aka Bios) screens. 
-![UEFI options in Windows 10](https://slack-files.com/T0VNSF68H-FD9ALCYLA-a61a2a631c)
 - Validate Boot mode is UEFI (not legacy), Fast boot is disabled, USB Boot is enabled.
 - Ensure the Generic flash disk is first in the EFI list
 - Exit and save changes, and ensure the USB stick with Ubuntu is plugged. 
 - You should boot to the USB stick that will display a menu, Select `Install Ubuntu`
 
-#### Disk partitions
-* Open the Disk management (right click on the start menu) 
-Shrink the Windows 10 partition to make space for Ubuntu
-If you have more then one unallocated partition:
-Download [easeUS] (http://www.easeus.com/partition-manager/epm-free.html)
-If the unallocated partitions are not adjacent:
-* Select partition 1 and choose “Move/Resize Partition” to change the position of partition I and one of the unallocated spaces.
-* Drag the partition handle to the left or right to combine the 2 unallocated spaces. Then, click “OK” to go back to the main interface again.
+### Installation
+There is a bug on Linux 18.04 with the Lenovo ideapad 330 mouse pad,  so at this stage the best is to connect to usb mouse.
 
-## Create the usb iso (done for you...)
-When you finish with all the partitions click "Apply".  
-* Download the ISO from the [Ubuntu](http://www.ubuntu.com/download/desktop)
-* Setup a bootable USB drive. This was the most tricky part. I've used [Universal USB Installer](http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/) and I had to first reformat my drive to NTFS, the extended FAT was failing the bootable enablement.
-* Once having Ubuntu CD ready as bootable on my drive I just restarted the PC,
-when the screen is black, click fn+f2 (Depending on the type of computer) then go to boot and set the usb-drive to be the first in the priority order.
-then click fn+10.
-and run the Ubuntu installer, before going to lunch...
+Once you've reboot from the USB, you shall go through the installer wizard
+- Select the languages and the wifi network
+- Select the Normal installation and the Install 3rd parties (proprietary software) 
+- Select `Install Ubuntu alongside with Windows Boot Manager`, if you do not have this option and have only `Erase disk and install Ubuntu`, it is sign the USB installer did not boot via UEFI. In such a case you need to return to Firmware since the USB booted in legacy mode
+- Drag the drive space to reduce Windows and increase Ubuntu (50 G for Windows, 200 for Ubuntu)
+- You're almost done, select Jerusalem Time zone
+- Enter `Shefing social trust` user, and a computer name like `saryk-ideapad330`. user shefing, password Shefing2017
+- Wait for a while...
 
 ## Initial setups
 
