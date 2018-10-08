@@ -10,8 +10,11 @@ I've selected [Ubuntu](https://www.ubuntu.com/) that is one of the most popular 
 Usually we are receiving a new computer with Windows installed on it, [Lenovo ideapad 330](https://www.lenovo.com/il/en/laptops/ideapad/300-series/Ideapad-330-15-Intel/p/88IP3000996) these days. It will come with a Windows boot [UEFI]![UEFI settings from Windows 10](https://files.slack.com/files-pri/T0VNSF68H-FD9ALCYLA/img_20181008_145556.jpg)(https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface). To not lose the Windows boot and to install Ubuntu with it it is essential to boot the USB disk in UEFI mode, so Ubuntu installer will detect it. If Ubuntu installer won't detect it, then we won't have a dual boot but rather a only windows / only linux machine. 
 
 - Boot the new computers (Windows only for now)
-- Select Restart with Shift key pressed and go via 'Advanced options' to `UEFI Firmware Settings' (ot reboot while pushing F2 key for a long time) to enter the Firmware (aka Bios) screens.
-
+- Select Restart with Shift key pressed and go via `Troubleshotting` | 'Advanced options' to `UEFI Firmware Settings' (ot reboot while pushing F2 key for a long time) to enter the Firmware (aka Bios) screens. ![UEFI options in Windows 10](![](https://shefing.slack.com/files/U0VNMJ1TJ/FD9ALCYLA/img_20181008_145556.jpg))
+- Validate Boot mode is UEFI (not legacy), Fast boot is disabled, USB Boot is enabled.
+- Ensure the Generic flash disk is first in the EFI list
+- Exit and save changes, and ensure the USB stick with Ubuntu is plugged. 
+- You should boot to the USB stick that will display a menu, Select `Install Ubuntu`
 
 #### Disk partitions
 * Open the Disk management (right click on the start menu) 
