@@ -31,7 +31,7 @@ Once you've reboot from the USB, you shall go through the installer wizard
 This is most easily done using [UKUU](https://www.omgubuntu.co.uk/2017/02/ukuu-easy-way-to-install-mainline-kernel-ubuntu): 
 - Add UKUU as a repo to the system: `sudo add-apt-repository ppa:teejee2008/ppa`
 - Install UKUU:  `sudo apt-get install ukuu`
-- run it: sudo ukuu --install-latest
+- run it: `sudo ukuu --install-latest`
 You should be done in few minutes, if no error, reboot and remove usb mouse. 
 
 ## Initial setups
