@@ -183,4 +183,3 @@ git config --global user.email philc@shefing.com
 ## Resources
 * [Reference manual](https://git-scm.com/docs) that is exactly like the --help output and that should be used to review the detail of a command 
 * [Pro Git book](https://git-scm.com/book/en/v2) that is an excellent book and should be the first resource to learn git. 
-* [Understanding Git from Android source project](https://source.android.com/source/git-resources.html)
