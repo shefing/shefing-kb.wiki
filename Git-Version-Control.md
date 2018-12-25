@@ -177,7 +177,9 @@ The advantage of git URLs (git@github.com:philjoseph/shefing-kb.wiki.git) is tha
 
 `git config --global user.name "Philippe Cohen"
 git config --global user.email philc@shefing.com
-`
+
+## Useful Studio code plugin
+[Git History, Search and More (including git log)](https://github.com/DonJayamanne/gitHistoryVSCode)
 
 ## Resources
 * [Reference manual](https://git-scm.com/docs) that is exactly like the --help output and that should be used to review the detail of a command 
