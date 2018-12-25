@@ -127,14 +127,13 @@ With the '-b' flag the command will create a new branch and switch to it.
 * Learn more about branches in the [Git branches](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell).
 
 
-## Rebasing
+### Merge strategy
 
-It is useful when you've started a branch from another branch that has evolved and you want to Rebase your branch on top of a new version of the ancestor branch:
+There are several and different way to conclude successful work done in a branch, and there are nicely detailed in this [Atlassian article: Pull Request Merge Strategies: The Great Debate](https://developer.atlassian.com/blog/2014/12/pull-request-merge-strategies-the-great-debate/). To make it short
+- Merge, with or without fast forward when the merge is trivial. Merge basically create a new commit that have two parents commit. 
+- Rebase, with out without squashing (that can also be done in merge). Rebase basically re-write the history of the rebased branch and apply one by one the commits of this branch.
 
-`git checkout mybranch`
-`git rebase master`
-
-Another way `git pull --rebase` will pull but rather than merge into will rebase. Read the [Rebasing section](https://git-scm.com/book/en/v2/Git-Branching-Rebasing)
+When to use merge and when rebase ? If you hesitate, go on the safe side and use merge. If you are the only one working on that branch, if you're not concerned by changing the commit UUIDs, and if you do not have plenty of commits in your branch, it may makes sense to rebase. If your branch is already in origin and or contains many commits, go on merge. 
 
 ## Gitflow workflow to manage development and production 
 ![gitflow workflow by Vincent Driessen](http://nvie.com/img/git-model@2x.png)
