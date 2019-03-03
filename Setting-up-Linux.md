@@ -34,6 +34,9 @@ This is most easily done using [UKUU](https://www.omgubuntu.co.uk/2017/02/ukuu-e
 - run it: `sudo ukuu --install-latest`
 You should be done in few minutes, if no error, reboot and remove usb mouse. 
 
+## Upgrade to Ubuntu 18.10
+See https://www.linuxbabe.com/ubuntu/upgrade-ubuntu-18-04-to-ubuntu-18-10
+
 ## Initial setups
 
     sudo apt-get install git-core git # to install git 
