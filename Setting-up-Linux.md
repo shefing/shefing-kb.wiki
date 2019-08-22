@@ -45,7 +45,8 @@ See https://www.linuxbabe.com/ubuntu/upgrade-ubuntu-18-04-to-ubuntu-18-10
     sudo apt-get update #to update the OS to the current.
     sudo apt-get install zsh # To install ZSH
     chsh -s /bin/zsh # To change default zsh - it requires a reboot!!
-    wget --no-check-certificate http://install.ohmyz.sh -O - | sh # to install Oh my Zshell
+    sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
+
     # Download Chrome from apt-get following https://www.howopensource.com/2011/10/install-google-chrome-in-ubuntu-11-10-11-04-10-10-10-04/
     wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo apt-key add - # add Google key to the repo
     sudo sh -c 'echo "deb http://dl.google.com/linux/chrome/deb/ stable main" >> /etc/apt/sources.list.d/google-chrome.list' # add the repo
