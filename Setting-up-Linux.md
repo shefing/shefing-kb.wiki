@@ -53,14 +53,6 @@ See https://www.linuxbabe.com/ubuntu/upgrade-ubuntu-18-04-to-ubuntu-18-10
     sudo apt-get update
     sudo apt-get install google-chrome-stable # or google-chrome-beta or google-chrome-unstable
 
-## Heroku toolbelt
-
-    sudo add-apt-repository "deb https://cli-assets.heroku.com/branches/stable/apt ./"
-    sudo apt-get install software-properties-common # debian only
-    sudo add-apt-repository "deb https://cli-assets.heroku.com/branches/stable/apt ./"
-    curl -L https://cli-assets.heroku.com/apt/release.key | sudo apt-key add -
-    sudo apt-get update
-    sudo apt-get install heroku
 
 ## Ruby on rails
 Ruby people claim that we shall not use Linux package to install Ruby since it will end up into an old package but rather use [Ruby Version Manager - RVM](rvm.io).
