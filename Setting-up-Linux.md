@@ -1,6 +1,7 @@
 Linux is a great OS for developer, as MacOS and other UNIX flavors. So we have selected Linux or MacOS as dev platforms, and we just avoid developing on Windows, at least when we have choice, since it's more complicated, less creative, less open etc.
 
-# Linux OS setup
+# Linux OS download & installation side-by-side with Windows
+if Linux is installed with 19.04 or higher, skip this section!
 
 ### Distro selection
 I've selected [Ubuntu](https://www.ubuntu.com/) that is one of the most popular Linux distro for desktops. I am open to changes if someone has a proposition. I've created a bootable usb disk that contains [Ubuntu Desktop 18.04](https://www.ubuntu.com/download/desktop/thank-you?version=18.04.1&architecture=amd64) and created from Windows using [Rufus](https://rufus.akeo.ie/) a bootable usb disk that is available for everyone. 
@@ -37,8 +38,9 @@ You should be done in few minutes, if no error, reboot and remove usb mouse.
 ## Upgrade to Ubuntu 18.10
 See https://www.linuxbabe.com/ubuntu/upgrade-ubuntu-18-04-to-ubuntu-18-10
 
-## Initial setups
-
+# Initial setups
+    set hostname to something like user_brand `sudo hostnamectl set-hostname naomi_asus`
+    sudo apt-get update
     sudo apt-get install git-core git # to install git 
     sudo apt-get update #to update the OS to the current.
     sudo apt-get install zsh # To install ZSH
