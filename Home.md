@@ -21,5 +21,6 @@ We take knowledge very seriously and we want to summarize here all we've learn i
 #### [[Android development fundamentals]]
 #### [[Game development: interaction with game controller]]
 ### [[Firebase]]
-## Open source projects
+## Open source
 ### [[Jekyll for static sites]]
+### [[Content projects with Payload]]
