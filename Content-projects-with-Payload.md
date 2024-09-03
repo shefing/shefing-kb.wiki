@@ -8,11 +8,24 @@
 ## Practice
 ### Setup
 ### Collections and Globals
+### Relationships
+### Blocks
+### Rich text
+### Theme and navigation
+### Using Moments
+### Slugs
+### Hooks
 ### Customize authoring view
+### Admin
 ### SSG within DevOps
 ### Live Preview
 ### Media management
+### Filterning
+### Versionning
+### Comments
 ### Migrations
 ### Concurrent access
 ### Search
-### SEO 
+### SEO
+### Data migrations
+
