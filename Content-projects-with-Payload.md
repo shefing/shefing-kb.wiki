@@ -20,14 +20,13 @@ Content systems shall be run via a CMS, and to have a complete control on the fr
 ### Relationships
 ### Blocks
 ### Rich text
-### Theme and navigation
-### Using Moments
-### Slugs
 ### Hooks
-### Customize authoring view
+### Authoring customizations
+ * Using Moments
+### Live Preview
+### Slugs
 ### Admin
 ### SSG within DevOps
-### Live Preview
 ### Media management
 ### Filterning
 ### Versionning
